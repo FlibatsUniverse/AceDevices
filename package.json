@@ -1,0 +1,26 @@
+{
+  "name": "acedevices",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Device definitions for Ace, the native Windows app for your setup.",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FlibatsUniverse/AceDevices.git"
+  },
+  "scripts": {
+    "check": "bun scripts/check.mjs",
+    "index": "bun scripts/index.mjs",
+    "golden": "bun scripts/golden.mjs",
+    "test": "bun test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "ci": "bun run format:check && bun run typecheck && bun run check && bun run test",
+    "typecheck": "tsc -p ."
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "typescript": "^7.1.2"
+  }
+}

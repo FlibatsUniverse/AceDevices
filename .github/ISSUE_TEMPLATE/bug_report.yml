@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a device that lights up wrong or behaves badly.
+labels: [bug]
+title: '[Bug] <title>'
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GitHub Issues are for development, not support!
+
+        If you have a question or need help using Ace, head to our [Discord server](https://www.flibat.com/discord) instead. Never paste keys, tokens or other secrets into an issue.
+
+  - type: input
+    id: device
+    attributes:
+      label: Which device?
+      description: The device id from `index.json`, or its name and USB ids.
+      placeholder: hyperx/alloy-origins-core
+    validations:
+      required: true
+
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: What happens?
+      description: Which LEDs, effects or controls are wrong?
+      placeholder: The keys on the right half stay dark ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: What is the expected behavior?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-take
+    attributes:
+      label: How do you reproduce it?
+      description: The steps you took, your firmware version and any message from the log.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agreement-check
+    attributes:
+      label: Request Agreement
+      options:
+        - label: I've searched existing issues and this hasn't been reported before
+        - label: This is not a support request
+        - label: I removed every key and secret from this report
+          required: true

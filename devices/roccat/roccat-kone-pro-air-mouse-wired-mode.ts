@@ -1,0 +1,314 @@
+import { hexToRgb } from '../../lib/color';
+import { writeHex } from '../../lib/hex';
+
+export const manifest: Manifest = {
+	id: 'roccat/roccat-kone-pro-air-mouse-wired-mode',
+	name: 'Roccat Kone Pro Air Wired Mode',
+	vendor: 'roccat',
+	kind: 'mouse',
+	usb: [{ vid: 0x1e7d, pid: 0x2c92 }],
+	grid: [3, 3],
+	conflicts: [],
+	controls: [
+		{
+			property: 'shutdownColor',
+			group: 'lighting',
+			label: 'Shutdown Color',
+			min: '0',
+			max: '360',
+			type: 'color',
+			default: '#009bde',
+		},
+		{
+			property: 'LightingMode',
+			group: 'lighting',
+			label: 'Lighting Mode',
+			type: 'combobox',
+			values: ['Canvas', 'Forced'],
+			default: 'Canvas',
+		},
+		{
+			property: 'forcedColor',
+			group: 'lighting',
+			label: 'Forced Color',
+			min: '0',
+			max: '360',
+			type: 'color',
+			default: '#009bde',
+		},
+		{
+			property: 'DpiControl',
+			group: 'mouse',
+			label: 'Enable Dpi Control',
+			type: 'boolean',
+			default: 'false',
+		},
+		{
+			property: 'dpi1',
+			group: 'mouse',
+			label: 'DPI 1',
+			step: '50',
+			type: 'number',
+			min: '50',
+			max: '19000',
+			default: '800',
+		},
+		{
+			property: 'dpi2',
+			group: 'mouse',
+			label: 'DPI 2',
+			step: '50',
+			type: 'number',
+			min: '50',
+			max: '19000',
+			default: '1200',
+		},
+		{
+			property: 'dpi3',
+			group: 'mouse',
+			label: 'DPI 3',
+			step: '50',
+			type: 'number',
+			min: '50',
+			max: '19000',
+			default: '1600',
+		},
+		{
+			property: 'dpi4',
+			group: 'mouse',
+			label: 'DPI 4',
+			step: '50',
+			type: 'number',
+			min: '50',
+			max: '19000',
+			default: '2000',
+		},
+		{
+			property: 'dpi5',
+			group: 'mouse',
+			label: 'DPI 5',
+			step: '50',
+			type: 'number',
+			min: '50',
+			max: '19000',
+			default: '3200',
+		},
+		{
+			property: 'pollingrate',
+			group: 'mouse',
+			label: 'Polling Rate',
+			type: 'combobox',
+			values: ['125Hz', '250Hz', '500Hz', '1000Hz'],
+			default: '500Hz',
+		},
+		{
+			property: 'angleSnapping',
+			group: 'mouse',
+			label: 'Angle Snapping',
+			type: 'boolean',
+			default: 'false',
+			tooltip: 'This toggles smoothing of the cursor. Increases smoothness of mouse movement, but decreases accuracy.',
+		},
+		{
+			property: 'lod',
+			group: 'mouse',
+			label: 'Lift Off Distance',
+			type: 'combobox',
+			values: ['Low', 'High'],
+			default: 'Low',
+			tooltip: 'Determines how high the mouse is off of your table before it stops registering movement.',
+		},
+		{
+			property: 'debounce',
+			group: 'mouse',
+			label: 'Debounce (ms)',
+			step: '1',
+			type: 'number',
+			min: '0',
+			max: '10',
+			default: '10',
+			tooltip: 'This sets how long the mouse waits before it responds to a double click in milliseconds.',
+		},
+		{
+			property: 'timeoutlength',
+			group: '',
+			label: 'Led Timeout Length (Minutes)',
+			step: '1',
+			type: 'number',
+			min: '0',
+			max: '30',
+			default: '15',
+			tooltip: 'This sets the amount of time in minutes that the mouse is idle before the leds turn off',
+		},
+	],
+};
+
+declare let shutdownColor: any;
+declare let LightingMode: any;
+declare let forcedColor: any;
+declare let DpiControl: any;
+declare let dpi1: any;
+declare let dpi2: any;
+declare let dpi3: any;
+declare let dpi4: any;
+declare let dpi5: any;
+declare let pollingrate: any;
+declare let angleSnapping: any;
+declare let lod: any;
+declare let debounce: any;
+declare let timeoutlength: any;
+
+const vKeys = [0, 1];
+const vLedNames = ['Left', 'Right'];
+const vLedPositions = [
+	[1, 0],
+	[2, 0],
+];
+
+const PollingDict = {
+	'125Hz': 0x03,
+	'250Hz': 0x02,
+	'500Hz': 0x01,
+	'1000Hz': 0x00,
+};
+export function ledNames() {
+	return vLedNames;
+}
+
+export function ledPositions() {
+	return vLedPositions;
+}
+
+export function init(): void {
+	if (DpiControl) {
+		Setup();
+	}
+}
+
+export function ondpi1Changed() {
+	Setup();
+}
+
+export function ondpi2Changed() {
+	Setup();
+}
+
+export function ondpi3Changed() {
+	Setup();
+}
+
+export function ondpi4Changed() {
+	Setup();
+}
+
+export function ondpi5Changed() {
+	Setup();
+}
+
+export function onPollingRateChanged() {
+	Setup();
+}
+
+export function onanglesnappingChanged() {
+	Setup();
+}
+
+export function ontimeoutlengthChanged() {
+	Setup();
+}
+
+export function ondebounceChanged() {
+	Setup();
+}
+
+export function onlodChanged() {
+	Setup();
+}
+
+function Setup() {
+	const packet: any[] = [];
+	packet[0] = 0x00;
+	packet[1] = 0x10;
+	packet[2] = 0x50;
+	packet[3] = 0x14;
+	packet[4] = 0x00;
+	packet[5] = 0x01;
+	packet[6] = PollingDict[pollingrate];
+	packet[7] = angleSnapping;
+	packet[8] = 0x00;
+	packet[9] = (dpi1 / 50) % 256;
+	packet[10] = Math.floor(dpi1 / 50 / 256);
+	packet[11] = (dpi2 / 50) % 256;
+	packet[12] = Math.floor(dpi2 / 50 / 256);
+	packet[13] = (dpi3 / 50) % 256;
+	packet[14] = Math.floor(dpi3 / 50 / 256);
+	packet[15] = (dpi4 / 50) % 256;
+	packet[16] = Math.floor(dpi4 / 50 / 256);
+	packet[17] = (dpi5 / 50) % 256;
+	packet[18] = Math.floor(dpi5 / 50 / 256);
+
+	if (lod == 'Low') {
+		packet[19] = 0x06;
+	}
+
+	if (lod == 'High') {
+		packet[19] = 0x07;
+	}
+
+	packet[20] = 0x00;
+	packet[21] = 0x80;
+	packet[22] = timeoutlength;
+	packet[23] = 0x00;
+	packet[24] = debounce;
+
+	hid.write(packet, 64);
+	writeHex('00 10 50 18 04', 64);
+	writeHex('00 90 0a', 64);
+}
+
+function sendZone(shutdown = false) {
+	const packet: any[] = [];
+	packet[0] = 0x0;
+	packet[1] = 0x10;
+	packet[2] = 0x10;
+	packet[3] = 0x0b;
+	packet[4] = 0x00;
+	packet[5] = 0x09;
+	packet[6] = 0x64;
+	packet[7] = 0x64;
+	packet[8] = 0x64;
+	packet[9] = 0x06;
+
+	for (let iIdx = 0; iIdx < vKeys.length; iIdx++) {
+		const iPxX = vLedPositions[iIdx][0];
+		const iPxY = vLedPositions[iIdx][1];
+		var col;
+
+		if (shutdown) {
+			col = hexToRgb(shutdownColor);
+		} else if (LightingMode === 'Forced') {
+			col = hexToRgb(forcedColor);
+		} else {
+			col = leds.color(iPxX, iPxY);
+		}
+
+		packet[vKeys[iIdx] * 3 + 10] = col[0];
+		packet[vKeys[iIdx] * 3 + 11] = col[1];
+		packet[vKeys[iIdx] * 3 + 12] = col[2];
+	}
+
+	hid.write(packet, 65);
+	hid.pause(5);
+}
+
+export function render(): void {
+	sendZone();
+}
+
+export function shutdown() {
+	sendZone(true);
+}
+
+export function match(endpoint: HidEndpoint) {
+	return endpoint.interface === 1;
+}

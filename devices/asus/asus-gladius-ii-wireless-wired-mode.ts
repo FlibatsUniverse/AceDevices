@@ -1,0 +1,100 @@
+import { hexToRgb } from '../../lib/color';
+
+export const manifest: Manifest = {
+	id: 'asus/asus-gladius-ii-wireless-wired-mode',
+	name: 'ASUS Gladius II Wireless - Wired Mode',
+	vendor: 'asus',
+	kind: 'mouse',
+	usb: [{ vid: 0x0b05, pid: 0x189e }],
+	grid: [3, 3],
+	conflicts: [],
+	controls: [
+		{
+			property: 'shutdownColor',
+			group: 'lighting',
+			label: 'Shutdown Color',
+			min: '0',
+			max: '360',
+			type: 'color',
+			default: '#009bde',
+		},
+		{
+			property: 'LightingMode',
+			group: 'lighting',
+			label: 'Lighting Mode',
+			type: 'combobox',
+			values: ['Canvas', 'Forced'],
+			default: 'Canvas',
+		},
+		{
+			property: 'forcedColor',
+			group: 'lighting',
+			label: 'Forced Color',
+			min: '0',
+			max: '360',
+			type: 'color',
+			default: '#009bde',
+		},
+	],
+};
+
+declare let shutdownColor: any;
+declare let LightingMode: any;
+declare let forcedColor: any;
+
+export function init(): void {}
+
+export function shutdown() {}
+
+const vKeyNames = ['Scroll Wheel', 'Logo'];
+
+const vKeyPositions = [
+	[1, 2],
+	[1, 0],
+];
+
+export function ledNames() {
+	return vKeyNames;
+}
+
+export function ledPositions() {
+	return vKeyPositions;
+}
+
+export function render(): void {
+	sendColors(0);
+	sendColors(1);
+}
+
+function sendColors(zone?: any, shutdown = false) {
+	const packet: any[] = [];
+	packet[0] = 0x00;
+	packet[1] = 0x51;
+	packet[2] = 0x28;
+	packet[3] = zone;
+	packet[4] = 0x00;
+	packet[5] = 0x00;
+	packet[6] = 0x04;
+
+	const iPxX = vKeyPositions[zone][0];
+	const iPxY = vKeyPositions[zone][1];
+	let col;
+
+	if (shutdown) {
+		col = hexToRgb(shutdownColor);
+	} else if (LightingMode === 'Forced') {
+		col = hexToRgb(forcedColor);
+	} else {
+		col = leds.color(iPxX, iPxY);
+	}
+
+	packet[7] = col[0];
+	packet[8] = col[1];
+	packet[9] = col[2];
+
+	hid.write(packet, 65);
+}
+
+export function match(endpoint: HidEndpoint) {
+	return endpoint.interface === 1;
+}

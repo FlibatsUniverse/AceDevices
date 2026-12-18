@@ -1,0 +1,7 @@
+[files]
+extend-exclude = [
+  "**/node_modules/",
+  "bun.lock",
+  "index.json",
+  "devices/**",
+]

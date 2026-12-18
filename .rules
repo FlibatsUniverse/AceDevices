@@ -1,0 +1,63 @@
+# AceDevices Rules
+
+## Issue and PR Guidelines
+
+- Never create an issue.
+- Never create a PR.
+- Do not commit or push unless told to in a message.
+
+## Commits
+
+- Use Conventional Commits for every commit, including merge commits.
+- No co-author trailers.
+- Never force-push main.
+
+## Philosophy
+
+- Solve problem at hand. No refactors unless asked.
+- Smallest diff wins. Three similar lines beat premature helper.
+- Less code with same behavior always wins.
+- Don't over-guard. Check only conditions that can actually occur.
+- Use doc comments, avoid inline comments unless absolutely necessary. Never heading comments like `=== Helper methods ===`.
+- Code should aim to be self-documenting.
+- Delete dead code. Don't comment out.
+- No AI generated notes or explanatory text in code or files.
+- Natural human text in docs, errors and descriptions. No dashes, no robotic phrasing. Descriptions start capitalized, end with period. US spelling: color, not colour.
+- No emojis in code, docs, commit messages or templates.
+
+## Devices
+
+- One TypeScript module per device at `devices/<vendor>/<slug>.ts`. The `id` in its manifest is `<vendor>/<slug>`.
+- Modules only use the host API in `docs/host-api.md` and import only from `lib/`. No network, files, timers or process access.
+- Code goes into `lib/` only when two or more devices need the same code with the same behavior.
+- Never claim a device is tested without a test on the real hardware.
+- Tabs, never spaces. YAML, JSON and Markdown use two spaces.
+- Never write colors to the memory of a device. No save or flash commands, ever.
+- A device that may save colors to its own memory when it receives them sets `steady: true`, so Ace only sends a color when it changes.
+- Add or change a device only from a protocol you can state, and test it on the real hardware.
+- `index.json` is generated. Run `bun run index` and never edit it by hand.
+
+## Security
+
+- `.env` is never needed and never committed.
+- Never add code that sends data anywhere. Modules have no network.
+
+## Commands
+
+- `bun run typecheck` type checks every device against `host.d.ts`.
+- `bun run typecheck` type checks every device.
+- `bun run check` validates every device.
+- `bun run golden` compares the calls every device makes with `tests/golden.json`.
+- `bun run index` rebuilds `index.json`.
+- `bun run test` runs the tests.
+- `bun run format` runs Prettier.
+- `bun run ci` runs the format check, the validator and the tests.
+
+## Policy
+
+Does NOT get merged:
+
+- AI slop, or changes the author does not understand.
+- Devices that were not tested on real hardware.
+- Modules that save to device memory, fetch anything, or run code from elsewhere.
+- Copied code without a license that allows it, and without credit.

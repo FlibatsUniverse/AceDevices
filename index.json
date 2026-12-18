@@ -1,0 +1,4345 @@
+{
+  "version": 1,
+  "devices": [
+    {
+      "id": "alienware/alienware-15-r3-laptop",
+      "name": "Alienware 15 R3",
+      "vendor": "alienware",
+      "kind": "laptop",
+      "usb": [
+        "187c:0530"
+      ],
+      "path": "devices/alienware/alienware-15-r3-laptop.ts"
+    },
+    {
+      "id": "alienware/alienware-aw3423dw",
+      "name": "Alienware AW3423DW",
+      "vendor": "alienware",
+      "kind": "monitor",
+      "usb": [
+        "187c:100b"
+      ],
+      "path": "devices/alienware/alienware-aw3423dw.ts"
+    },
+    {
+      "id": "alienware/alienware-aw3821dw",
+      "name": "Alienware AW3821DW",
+      "vendor": "alienware",
+      "kind": "monitor",
+      "usb": [
+        "187c:1008"
+      ],
+      "path": "devices/alienware/alienware-aw3821dw.ts"
+    },
+    {
+      "id": "amd/amd-wraith-prism",
+      "name": "AMD Wraith Prism",
+      "vendor": "amd",
+      "kind": "cooler",
+      "usb": [
+        "2516:0051"
+      ],
+      "path": "devices/amd/amd-wraith-prism.ts"
+    },
+    {
+      "id": "anne/anne-pro-2-a297-keyboard",
+      "name": "Anne Pro 2",
+      "vendor": "anne",
+      "kind": "keyboard",
+      "usb": [
+        "3311:a297"
+      ],
+      "path": "devices/anne/anne-pro-2-a297-keyboard.ts"
+    },
+    {
+      "id": "anne/anne-pro-2-keyboard",
+      "name": "Anne Pro 2",
+      "vendor": "anne",
+      "kind": "keyboard",
+      "usb": [
+        "04d9:a293",
+        "04d9:a292"
+      ],
+      "path": "devices/anne/anne-pro-2-keyboard.ts"
+    },
+    {
+      "id": "aqua-computer/aqua-computer-farbwerk-360",
+      "name": "Aqua Computer Farbwerk 360",
+      "vendor": "aqua-computer",
+      "kind": "controller",
+      "usb": [
+        "0c70:f010"
+      ],
+      "path": "devices/aqua-computer/aqua-computer-farbwerk-360.ts"
+    },
+    {
+      "id": "aqua-computer/aqua-computer-farbwerk-nano",
+      "name": "Aqua Computer Farbwerk Nano",
+      "vendor": "aqua-computer",
+      "kind": "controller",
+      "usb": [
+        "0c70:f00f"
+      ],
+      "path": "devices/aqua-computer/aqua-computer-farbwerk-nano.ts"
+    },
+    {
+      "id": "asrock/asrock-motherboard-controller",
+      "name": "Asrock Motherboard",
+      "vendor": "asrock",
+      "kind": "motherboard",
+      "usb": [
+        "26ce:01a2"
+      ],
+      "path": "devices/asrock/asrock-motherboard-controller.ts"
+    },
+    {
+      "id": "asus/asus-aura-terminal-controller",
+      "name": "Asus Aura Terminal",
+      "vendor": "asus",
+      "kind": "motherboard",
+      "usb": [
+        "0b05:1889"
+      ],
+      "path": "devices/asus/asus-aura-terminal-controller.ts"
+    },
+    {
+      "id": "asus/asus-chakram-core-mouse",
+      "name": "ASUS Chakram Core",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:1958"
+      ],
+      "path": "devices/asus/asus-chakram-core-mouse.ts"
+    },
+    {
+      "id": "asus/asus-chakram-wireless-mouse",
+      "name": "ASUS Chakram Wireless",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:18e3",
+        "0b05:18e5"
+      ],
+      "path": "devices/asus/asus-chakram-wireless-mouse.ts"
+    },
+    {
+      "id": "asus/asus-chakram-x-mouse",
+      "name": "ASUS Chakram X",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:1a1a"
+      ],
+      "path": "devices/asus/asus-chakram-x-mouse.ts"
+    },
+    {
+      "id": "asus/asus-gladius-ii-core",
+      "name": "ASUS Gladius II Core",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:18dd"
+      ],
+      "path": "devices/asus/asus-gladius-ii-core.ts"
+    },
+    {
+      "id": "asus/asus-gladius-ii-origin",
+      "name": "ASUS Gladius II Origin",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:1877",
+        "0b05:1845"
+      ],
+      "path": "devices/asus/asus-gladius-ii-origin.ts"
+    },
+    {
+      "id": "asus/asus-gladius-ii-wireless",
+      "name": "ASUS Gladius II Wireless",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:18a0"
+      ],
+      "path": "devices/asus/asus-gladius-ii-wireless.ts"
+    },
+    {
+      "id": "asus/asus-gladius-ii-wireless-wired-mode",
+      "name": "ASUS Gladius II Wireless - Wired Mode",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:189e"
+      ],
+      "path": "devices/asus/asus-gladius-ii-wireless-wired-mode.ts"
+    },
+    {
+      "id": "asus/asus-gladius-iii-aimpoint",
+      "name": "ASUS ROG Gladius III Aimpoint",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:1a72",
+        "0b05:1a70"
+      ],
+      "path": "devices/asus/asus-gladius-iii-aimpoint.ts"
+    },
+    {
+      "id": "asus/asus-impact-ii-0x1956-mouse",
+      "name": "ROG STRIX IMPACT II ELECTRO PUNK",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:1956"
+      ],
+      "path": "devices/asus/asus-impact-ii-0x1956-mouse.ts"
+    },
+    {
+      "id": "asus/asus-impact-ii-mouse",
+      "name": "ASUS Impact II",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:18e1",
+        "0b05:19d2"
+      ],
+      "path": "devices/asus/asus-impact-ii-mouse.ts"
+    },
+    {
+      "id": "asus/asus-impact-ii-wireless",
+      "name": "ASUS Impact II Wireless",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:1947",
+        "0b05:1949"
+      ],
+      "path": "devices/asus/asus-impact-ii-wireless.ts"
+    },
+    {
+      "id": "asus/asus-motherboard-argb-controller",
+      "name": "ASUS Aura ARGB Header Controller",
+      "vendor": "asus",
+      "kind": "motherboard",
+      "usb": [
+        "0b05:18a3",
+        "0b05:18a5",
+        "0b05:1867",
+        "0b05:1872"
+      ],
+      "path": "devices/asus/asus-motherboard-argb-controller.ts"
+    },
+    {
+      "id": "asus/asus-motherboard-controller",
+      "name": "ASUS Aura Motherboard Controller",
+      "vendor": "asus",
+      "kind": "motherboard",
+      "usb": [
+        "0b05:18f3",
+        "0b05:19af",
+        "0b05:1939"
+      ],
+      "path": "devices/asus/asus-motherboard-controller.ts"
+    },
+    {
+      "id": "asus/asus-pg43uq-monitor",
+      "name": "ASUS PG43UQ",
+      "vendor": "asus",
+      "kind": "monitor",
+      "usb": [
+        "0b05:1931"
+      ],
+      "path": "devices/asus/asus-pg43uq-monitor.ts"
+    },
+    {
+      "id": "asus/asus-rog-azoth-keyboard",
+      "name": "ASUS ROG Azoth",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:1a83",
+        "0b05:1a85"
+      ],
+      "path": "devices/asus/asus-rog-azoth-keyboard.ts"
+    },
+    {
+      "id": "asus/asus-rog-balteus",
+      "name": "Asus ROG Balteus",
+      "vendor": "asus",
+      "kind": "mousepad",
+      "usb": [
+        "0b05:1891"
+      ],
+      "path": "devices/asus/asus-rog-balteus.ts"
+    },
+    {
+      "id": "asus/asus-rog-balteus-qi",
+      "name": "Asus ROG Balteus Qi",
+      "vendor": "asus",
+      "kind": "mousepad",
+      "usb": [
+        "0b05:1890"
+      ],
+      "path": "devices/asus/asus-rog-balteus-qi.ts"
+    },
+    {
+      "id": "asus/asus-rog-claymore-i",
+      "name": "ASUS ROG Claymore",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:184d"
+      ],
+      "path": "devices/asus/asus-rog-claymore-i.ts"
+    },
+    {
+      "id": "asus/asus-rog-claymore-ii",
+      "name": "ASUS ROG Claymore II",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:196b"
+      ],
+      "path": "devices/asus/asus-rog-claymore-ii.ts"
+    },
+    {
+      "id": "asus/asus-rog-falchion",
+      "name": "Asus ROG Falchion",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:193c",
+        "0b05:193e"
+      ],
+      "path": "devices/asus/asus-rog-falchion.ts"
+    },
+    {
+      "id": "asus/asus-rog-keris-mouse",
+      "name": "ASUS ROG Keris",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:195c",
+        "0b05:1960",
+        "0b05:195e",
+        "0b05:1a59"
+      ],
+      "path": "devices/asus/asus-rog-keris-mouse.ts"
+    },
+    {
+      "id": "asus/asus-rog-pugio-i-mouse",
+      "name": "ROG PUGIO",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:1846"
+      ],
+      "path": "devices/asus/asus-rog-pugio-i-mouse.ts"
+    },
+    {
+      "id": "asus/asus-rog-pugio-ii-mouse",
+      "name": "ASUS ROG Pugio II",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:1906"
+      ],
+      "path": "devices/asus/asus-rog-pugio-ii-mouse.ts"
+    },
+    {
+      "id": "asus/asus-rog-strix-flare",
+      "name": "ASUS ROG Strix Flare",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:1875",
+        "0b05:18af",
+        "0b05:18cf"
+      ],
+      "path": "devices/asus/asus-rog-strix-flare.ts"
+    },
+    {
+      "id": "asus/asus-rog-strix-lc",
+      "name": "ASUS ROG Strix LC",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:879e"
+      ],
+      "path": "devices/asus/asus-rog-strix-lc.ts"
+    },
+    {
+      "id": "asus/asus-rog-strix-scope",
+      "name": "ASUS ROG Strix Scope",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:18f8"
+      ],
+      "path": "devices/asus/asus-rog-strix-scope.ts"
+    },
+    {
+      "id": "asus/asus-rog-strix-scope-electro-punk-tkl",
+      "name": "ASUS ROG Strix Scope Electro Punk TKL",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:1954"
+      ],
+      "path": "devices/asus/asus-rog-strix-scope-electro-punk-tkl.ts"
+    },
+    {
+      "id": "asus/asus-rog-strix-scope-rx",
+      "name": "ASUS ROG Strix Scope RX",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:1951"
+      ],
+      "path": "devices/asus/asus-rog-strix-scope-rx.ts"
+    },
+    {
+      "id": "asus/asus-rog-strix-scope-rx-tkl-deluxe-keyboard",
+      "name": "ASUS ROG Strix Scope RX TKL DELUXE",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:1a05"
+      ],
+      "path": "devices/asus/asus-rog-strix-scope-rx-tkl-deluxe-keyboard.ts"
+    },
+    {
+      "id": "asus/asus-rog-strix-scope-tkl",
+      "name": "ASUS ROG Strix Scope TKL",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:190c"
+      ],
+      "path": "devices/asus/asus-rog-strix-scope-tkl.ts"
+    },
+    {
+      "id": "asus/asus-rog-strix-scope-tkl-moonlight-white-keyboard",
+      "name": "ASUS ROG Strix Scope NX TKL Moonlight White",
+      "vendor": "asus",
+      "kind": "keyboard",
+      "usb": [
+        "0b05:19d0"
+      ],
+      "path": "devices/asus/asus-rog-strix-scope-tkl-moonlight-white-keyboard.ts"
+    },
+    {
+      "id": "asus/asus-rog-throne-qi-stand",
+      "name": "Asus ROG Throne",
+      "vendor": "asus",
+      "kind": "mousepad",
+      "usb": [
+        "0b05:18c5",
+        "0b05:18d9"
+      ],
+      "path": "devices/asus/asus-rog-throne-qi-stand.ts"
+    },
+    {
+      "id": "asus/asus-ryujin1-aio",
+      "name": "ASUS ROG Ryujin I",
+      "vendor": "asus",
+      "kind": "cooler",
+      "usb": [
+        "0b05:18ae"
+      ],
+      "path": "devices/asus/asus-ryujin1-aio.ts"
+    },
+    {
+      "id": "asus/asus-spatha-x-wireless",
+      "name": "ASUS Spatha X Wireless",
+      "vendor": "asus",
+      "kind": "mouse",
+      "usb": [
+        "0b05:1979",
+        "0b05:1977"
+      ],
+      "path": "devices/asus/asus-spatha-x-wireless.ts"
+    },
+    {
+      "id": "asus/asus-strix-laptop",
+      "name": "ROG Strix Scar (2022)",
+      "vendor": "asus",
+      "kind": "laptop",
+      "usb": [
+        "0b05:19b6"
+      ],
+      "path": "devices/asus/asus-strix-laptop.ts"
+    },
+    {
+      "id": "asus/asus-zephyrus",
+      "name": "Asus Laptop",
+      "vendor": "asus",
+      "kind": "laptop",
+      "usb": [
+        "0b05:1866"
+      ],
+      "path": "devices/asus/asus-zephyrus.ts"
+    },
+    {
+      "id": "coolermaster/cooler-master-a-rgb-led-small-controller",
+      "name": "Cooler Master A-RGB LED Small Controller",
+      "vendor": "coolermaster",
+      "kind": "cooler",
+      "usb": [
+        "2516:1000"
+      ],
+      "path": "devices/coolermaster/cooler-master-a-rgb-led-small-controller.ts"
+    },
+    {
+      "id": "coolermaster/cooler-master-argb-controller",
+      "name": "Cooler Master ARGB Controller",
+      "vendor": "coolermaster",
+      "kind": "cooler",
+      "usb": [
+        "2516:1011"
+      ],
+      "path": "devices/coolermaster/cooler-master-argb-controller.ts"
+    },
+    {
+      "id": "coolermaster/cooler-master-gen2-led-controller-a1",
+      "name": "Cooler Master Gen2 LED Controller A1",
+      "vendor": "coolermaster",
+      "kind": "cooler",
+      "usb": [
+        "2516:0173",
+        "2516:01c9"
+      ],
+      "path": "devices/coolermaster/cooler-master-gen2-led-controller-a1.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-ck530-v2-keyboard",
+      "name": "CoolerMaster CK530 V2",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:0147"
+      ],
+      "path": "devices/coolermaster/coolermaster-ck530-v2-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-ck550-v2-keyboard",
+      "name": "CoolerMaster CK550 V2",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:0145"
+      ],
+      "path": "devices/coolermaster/coolermaster-ck550-v2-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-ck552-v2-keyboard",
+      "name": "CoolerMaster CK552 V2",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:007f"
+      ],
+      "path": "devices/coolermaster/coolermaster-ck552-v2-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-mk730-keyboard",
+      "name": "CoolerMaster MK730",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:008f"
+      ],
+      "path": "devices/coolermaster/coolermaster-mk730-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-mk750-keyboard",
+      "name": "CoolerMaster MK750",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:0067"
+      ],
+      "path": "devices/coolermaster/coolermaster-mk750-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-mk850-keyboard",
+      "name": "CoolerMaster MK850",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:0069"
+      ],
+      "path": "devices/coolermaster/coolermaster-mk850-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-mm711-mouse",
+      "name": "Cooler Master MM711 Gaming Mouse",
+      "vendor": "coolermaster",
+      "kind": "mousepad",
+      "usb": [
+        "2516:0101"
+      ],
+      "path": "devices/coolermaster/coolermaster-mm711-mouse.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-mp750l-mat",
+      "name": "Cooler Master MP750L Mouse Pad",
+      "vendor": "coolermaster",
+      "kind": "mousepad",
+      "usb": [
+        "2516:0107"
+      ],
+      "path": "devices/coolermaster/coolermaster-mp750l-mat.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-mp750m-mat",
+      "name": "Cooler Master MP750m Mouse Pad",
+      "vendor": "coolermaster",
+      "kind": "mousepad",
+      "usb": [
+        "2516:0105"
+      ],
+      "path": "devices/coolermaster/coolermaster-mp750m-mat.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-mp860-mat",
+      "name": "Cooler Master MP860 Mouse Pad",
+      "vendor": "coolermaster",
+      "kind": "mousepad",
+      "usb": [
+        "2516:006d"
+      ],
+      "path": "devices/coolermaster/coolermaster-mp860-mat.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-sk622-keyboard",
+      "name": "CoolerMaster SK622",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:0149",
+        "2516:014b"
+      ],
+      "path": "devices/coolermaster/coolermaster-sk622-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-sk650-keyboard",
+      "name": "CoolerMaster SK650",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:008d",
+        "2516:0123"
+      ],
+      "path": "devices/coolermaster/coolermaster-sk650-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-sk652-keyboard",
+      "name": "CoolerMaster SK652",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:015d"
+      ],
+      "path": "devices/coolermaster/coolermaster-sk652-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/coolermaster-sk653-keyboard",
+      "name": "CoolerMaster SK653",
+      "vendor": "coolermaster",
+      "kind": "keyboard",
+      "usb": [
+        "2516:01ab"
+      ],
+      "path": "devices/coolermaster/coolermaster-sk653-keyboard.ts"
+    },
+    {
+      "id": "coolermaster/intel-arc770-gpu",
+      "name": "Intel Arc 770",
+      "vendor": "coolermaster",
+      "kind": "gpu",
+      "usb": [
+        "2516:01b5"
+      ],
+      "path": "devices/coolermaster/intel-arc770-gpu.ts"
+    },
+    {
+      "id": "corsair/corsair-dark-core-pro-mouse-wired",
+      "name": "Corsair Dark Core RGB Pro Wired Mode",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b80"
+      ],
+      "path": "devices/corsair/corsair-dark-core-pro-mouse-wired.ts"
+    },
+    {
+      "id": "corsair/corsair-dark-core-pro-mouse-wireless",
+      "name": "Corsair Dark Core RGB Pro Wireless Mode",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b81"
+      ],
+      "path": "devices/corsair/corsair-dark-core-pro-mouse-wireless.ts"
+    },
+    {
+      "id": "corsair/corsair-dark-core-pro-se-mouse-wired",
+      "name": "Corsair Dark Core RGB Pro SE Wired Mode",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b7e"
+      ],
+      "path": "devices/corsair/corsair-dark-core-pro-se-mouse-wired.ts"
+    },
+    {
+      "id": "corsair/corsair-dark-core-pro-se-mouse-wireless",
+      "name": "Corsair Dark Core RGB Pro SE Wireless Mode",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1ba6",
+        "1b1c:1b7f"
+      ],
+      "path": "devices/corsair/corsair-dark-core-pro-se-mouse-wireless.ts"
+    },
+    {
+      "id": "corsair/corsair-dark-core-rgb-pro-se-wired-mode",
+      "name": "Corsair Dark Core RGB Pro SE Wired Mode",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b7e"
+      ],
+      "path": "devices/corsair/corsair-dark-core-rgb-pro-se-wired-mode.ts"
+    },
+    {
+      "id": "corsair/corsair-harpoon-wireless-mouse-wired",
+      "name": "Corsair Harpoon Wireless - WIRED",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b5e"
+      ],
+      "path": "devices/corsair/corsair-harpoon-wireless-mouse-wired.ts"
+    },
+    {
+      "id": "corsair/corsair-harpoon-wireless-mouse-wireless",
+      "name": "Corsair Harpoon Wireless - Wireless",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b65"
+      ],
+      "path": "devices/corsair/corsair-harpoon-wireless-mouse-wireless.ts"
+    },
+    {
+      "id": "corsair/corsair-hs80-rgb-usb-gaming-headset",
+      "name": "Corsair HS80 RGB USB Gaming Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a69"
+      ],
+      "path": "devices/corsair/corsair-hs80-rgb-usb-gaming-headset.ts"
+    },
+    {
+      "id": "corsair/corsair-hs80-rgb-usb-gaming-headset-0x0a71",
+      "name": "Corsair HS80 RGB USB Gaming Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a71"
+      ],
+      "path": "devices/corsair/corsair-hs80-rgb-usb-gaming-headset-0x0a71.ts"
+    },
+    {
+      "id": "corsair/corsair-hs80-rgb-wired-gaming-headset",
+      "name": "Corsair HS80 RGB Wired Gaming Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a88"
+      ],
+      "path": "devices/corsair/corsair-hs80-rgb-wired-gaming-headset.ts"
+    },
+    {
+      "id": "corsair/corsair-hs80-rgb-wireless-gaming-headset",
+      "name": "Corsair HS80 RGB Wireless Gaming Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a6b"
+      ],
+      "path": "devices/corsair/corsair-hs80-rgb-wireless-gaming-headset.ts"
+    },
+    {
+      "id": "corsair/corsair-hs80-rgb-wireless-gaming-headset-0x0a73",
+      "name": "Corsair HS80 RGB Wireless Gaming Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a73"
+      ],
+      "path": "devices/corsair/corsair-hs80-rgb-wireless-gaming-headset-0x0a73.ts"
+    },
+    {
+      "id": "corsair/corsair-iron-claw-wireless-mouse-wired",
+      "name": "Corsair IronClaw Wireless - WIRED",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b4c"
+      ],
+      "path": "devices/corsair/corsair-iron-claw-wireless-mouse-wired.ts"
+    },
+    {
+      "id": "corsair/corsair-iron-claw-wireless-mouse-wireless",
+      "name": "Corsair IronClaw Wireless - Wireless",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b66"
+      ],
+      "path": "devices/corsair/corsair-iron-claw-wireless-mouse-wireless.ts"
+    },
+    {
+      "id": "corsair/corsair-k100-rgb-keyboard",
+      "name": "Corsair K100 RGB",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b7d",
+        "1b1c:1bc5",
+        "1b1c:1b7c"
+      ],
+      "path": "devices/corsair/corsair-k100-rgb-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k55-pro-keyboard",
+      "name": "Corsair K55 Pro",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1ba4"
+      ],
+      "path": "devices/corsair/corsair-k55-pro-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k55-pro-xt-keyboard",
+      "name": "Corsair K55 Pro XT",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1ba1"
+      ],
+      "path": "devices/corsair/corsair-k55-pro-xt-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k55-rgb-keyboard",
+      "name": "Corsair K55 RGB Keyboard",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b3d"
+      ],
+      "path": "devices/corsair/corsair-k55-rgb-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k57-wired",
+      "name": "Corsair K57 Wired Mode",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b6e"
+      ],
+      "path": "devices/corsair/corsair-k57-wired.ts"
+    },
+    {
+      "id": "corsair/corsair-k60-pro-keyboard",
+      "name": "Corsair K60 Pro",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1ba0"
+      ],
+      "path": "devices/corsair/corsair-k60-pro-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k60-pro-lowprofile-keyboard",
+      "name": "Corsair K60 Pro Low Profile",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1bad"
+      ],
+      "path": "devices/corsair/corsair-k60-pro-lowprofile-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k60-pro-se-keyboard",
+      "name": "Corsair K60 Pro SE",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b8d"
+      ],
+      "path": "devices/corsair/corsair-k60-pro-se-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k65-mini-keyboard",
+      "name": "Corsair K65 Mini",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1baf",
+        "1b1c:1bcf",
+        "1b1c:1bc3",
+        "1b1c:1bbd"
+      ],
+      "path": "devices/corsair/corsair-k65-mini-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k68-rgb-keyboard",
+      "name": "Corsair K68 RGB Keyboard",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b4f"
+      ],
+      "path": "devices/corsair/corsair-k68-rgb-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k70-pro-keyboard",
+      "name": "Corsair K70 Pro",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1bc4",
+        "1b1c:1bb3",
+        "1b1c:1bd4",
+        "1b1c:1bc6"
+      ],
+      "path": "devices/corsair/corsair-k70-pro-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k70-tkl-keyboard",
+      "name": "Corsair K70 TKL",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b73",
+        "1b1c:1bb9"
+      ],
+      "path": "devices/corsair/corsair-k70-tkl-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k95-plat-keyboard",
+      "name": "Corsair K95 Plat",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b2d"
+      ],
+      "path": "devices/corsair/corsair-k95-plat-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-k95-plat-xt-keyboard",
+      "name": "Corsair K95 Plat XT",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b89"
+      ],
+      "path": "devices/corsair/corsair-k95-plat-xt-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-lighting-commander-core",
+      "name": "Corsair Commander Core",
+      "vendor": "corsair",
+      "kind": "controller",
+      "usb": [
+        "1b1c:0c1c",
+        "1b1c:0c32"
+      ],
+      "path": "devices/corsair/corsair-lighting-commander-core.ts"
+    },
+    {
+      "id": "corsair/corsair-lighting-commander-core-xt",
+      "name": "Corsair Commander Core XT",
+      "vendor": "corsair",
+      "kind": "controller",
+      "usb": [
+        "1b1c:0c2a"
+      ],
+      "path": "devices/corsair/corsair-lighting-commander-core-xt.ts"
+    },
+    {
+      "id": "corsair/corsair-lighting-commander-pro",
+      "name": "Corsair Commander Pro",
+      "vendor": "corsair",
+      "kind": "controller",
+      "usb": [
+        "1b1c:0c10",
+        "1b1c:1d00"
+      ],
+      "path": "devices/corsair/corsair-lighting-commander-pro.ts"
+    },
+    {
+      "id": "corsair/corsair-lighting-node-core",
+      "name": "Corsair Lighting Node Core ",
+      "vendor": "corsair",
+      "kind": "controller",
+      "usb": [
+        "1b1c:0c1a"
+      ],
+      "path": "devices/corsair/corsair-lighting-node-core.ts"
+    },
+    {
+      "id": "corsair/corsair-lighting-node-pro",
+      "name": "Corsair Lighting Node Pro ",
+      "vendor": "corsair",
+      "kind": "controller",
+      "usb": [
+        "1b1c:0c0b"
+      ],
+      "path": "devices/corsair/corsair-lighting-node-pro.ts"
+    },
+    {
+      "id": "corsair/corsair-ls100-light-strips",
+      "name": "Corsair LS100 Light Strips",
+      "vendor": "corsair",
+      "kind": "controller",
+      "usb": [
+        "1b1c:0c1e"
+      ],
+      "path": "devices/corsair/corsair-ls100-light-strips.ts"
+    },
+    {
+      "id": "corsair/corsair-lt100-lighting-tower",
+      "name": "Corsair LT100 Lighting Tower Controller",
+      "vendor": "corsair",
+      "kind": "controller",
+      "usb": [
+        "1b1c:0c23"
+      ],
+      "path": "devices/corsair/corsair-lt100-lighting-tower.ts"
+    },
+    {
+      "id": "corsair/corsair-m55-mouse",
+      "name": "Corsair M55 Mouse",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b70"
+      ],
+      "path": "devices/corsair/corsair-m55-mouse.ts"
+    },
+    {
+      "id": "corsair/corsair-mm700-rgb-mousepad",
+      "name": "Corsair MM700 RGB",
+      "vendor": "corsair",
+      "kind": "mousepad",
+      "usb": [
+        "1b1c:1b9b",
+        "1b1c:1bc9"
+      ],
+      "path": "devices/corsair/corsair-mm700-rgb-mousepad.ts"
+    },
+    {
+      "id": "corsair/corsair-mm800-rgb-polaris-mousepad",
+      "name": "Corsair MM800 RGB Polaris",
+      "vendor": "corsair",
+      "kind": "mousepad",
+      "usb": [
+        "1b1c:1b3b"
+      ],
+      "path": "devices/corsair/corsair-mm800-rgb-polaris-mousepad.ts"
+    },
+    {
+      "id": "corsair/corsair-sabre-pro-mouse",
+      "name": "Corsair Sabre Pro",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b79"
+      ],
+      "path": "devices/corsair/corsair-sabre-pro-mouse.ts"
+    },
+    {
+      "id": "corsair/corsair-sabre-rgb-mouse",
+      "name": "Corsair Sabre RGB",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b14"
+      ],
+      "path": "devices/corsair/corsair-sabre-rgb-mouse.ts"
+    },
+    {
+      "id": "corsair/corsair-sabre-rgb-optical-mouse",
+      "name": "Corsair Sabre RGB Optical",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1b2f"
+      ],
+      "path": "devices/corsair/corsair-sabre-rgb-optical-mouse.ts"
+    },
+    {
+      "id": "corsair/corsair-sabre-rgb-pro-wireless-mouse",
+      "name": "Corsair Sabre RGB PRO Wireless",
+      "vendor": "corsair",
+      "kind": "mouse",
+      "usb": [
+        "1b1c:1ba6"
+      ],
+      "path": "devices/corsair/corsair-sabre-rgb-pro-wireless-mouse.ts"
+    },
+    {
+      "id": "corsair/corsair-spec-omega-case",
+      "name": "Corsair Spec Omega Case",
+      "vendor": "corsair",
+      "kind": "controller",
+      "usb": [
+        "1b1c:1d04"
+      ],
+      "path": "devices/corsair/corsair-spec-omega-case.ts"
+    },
+    {
+      "id": "corsair/corsair-st100-headset-stand",
+      "name": "Corsair ST100 HeadSet Stand",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a34"
+      ],
+      "path": "devices/corsair/corsair-st100-headset-stand.ts"
+    },
+    {
+      "id": "corsair/corsair-strafe-keyboard",
+      "name": "Corsair Strafe Keyboard",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b20",
+        "1b1c:1b15"
+      ],
+      "path": "devices/corsair/corsair-strafe-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-strafe-mk2-keyboard",
+      "name": "Corsair Strafe MK2",
+      "vendor": "corsair",
+      "kind": "keyboard",
+      "usb": [
+        "1b1c:1b48"
+      ],
+      "path": "devices/corsair/corsair-strafe-mk2-keyboard.ts"
+    },
+    {
+      "id": "corsair/corsair-virtuoso-headset",
+      "name": "Corsair Virtuoso Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a42"
+      ],
+      "path": "devices/corsair/corsair-virtuoso-headset.ts"
+    },
+    {
+      "id": "corsair/corsair-virtuoso-headset-0x0a41",
+      "name": "Corsair Virtuoso Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a41"
+      ],
+      "path": "devices/corsair/corsair-virtuoso-headset-0x0a41.ts"
+    },
+    {
+      "id": "corsair/corsair-virtuoso-headset-wired",
+      "name": "Corsair Virtuoso Headset - Wired",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a43"
+      ],
+      "path": "devices/corsair/corsair-virtuoso-headset-wired.ts"
+    },
+    {
+      "id": "corsair/corsair-virtuoso-se-gaming-headset",
+      "name": "Corsair Virtuoso Gaming SE Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:a346"
+      ],
+      "path": "devices/corsair/corsair-virtuoso-se-gaming-headset.ts"
+    },
+    {
+      "id": "corsair/corsair-virtuoso-se-headset",
+      "name": "Corsair Virtuoso SE Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a3e"
+      ],
+      "path": "devices/corsair/corsair-virtuoso-se-headset.ts"
+    },
+    {
+      "id": "corsair/corsair-virtuoso-se-headset-wired",
+      "name": "Corsair Virtuoso SE Headset - Wired",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a3d"
+      ],
+      "path": "devices/corsair/corsair-virtuoso-se-headset-wired.ts"
+    },
+    {
+      "id": "corsair/corsair-virtuoso-wireless-gaming-headset",
+      "name": "Corsair Virtuoso Wireless Gaming Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a4c",
+        "1b1c:0a5c"
+      ],
+      "path": "devices/corsair/corsair-virtuoso-wireless-gaming-headset.ts"
+    },
+    {
+      "id": "corsair/corsair-virtuoso-xt-headset",
+      "name": "Corsair Virtuoso XT Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a64"
+      ],
+      "path": "devices/corsair/corsair-virtuoso-xt-headset.ts"
+    },
+    {
+      "id": "corsair/corsair-void-elite-headset",
+      "name": "Corsair Void Elite Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a56"
+      ],
+      "path": "devices/corsair/corsair-void-elite-headset.ts"
+    },
+    {
+      "id": "corsair/corsair-void-elite-headset-0x0a52",
+      "name": "Corsair Void Elite Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a52"
+      ],
+      "path": "devices/corsair/corsair-void-elite-headset-0x0a52.ts"
+    },
+    {
+      "id": "corsair/corsair-void-elite-headset-wireless-0x0a51",
+      "name": "Corsair Void Elite Wireless Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a51"
+      ],
+      "path": "devices/corsair/corsair-void-elite-headset-wireless-0x0a51.ts"
+    },
+    {
+      "id": "corsair/corsair-void-elite-headset-wireless-0x0a55",
+      "name": "Corsair Void Elite Wireless Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a55"
+      ],
+      "path": "devices/corsair/corsair-void-elite-headset-wireless-0x0a55.ts"
+    },
+    {
+      "id": "corsair/corsair-void-elite-headset-wireless-0x0a75",
+      "name": "Corsair Void Elite Wireless Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a75"
+      ],
+      "path": "devices/corsair/corsair-void-elite-headset-wireless-0x0a75.ts"
+    },
+    {
+      "id": "corsair/corsair-void-pro-headset-0x0a14",
+      "name": "Corsair Void Pro Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a14"
+      ],
+      "path": "devices/corsair/corsair-void-pro-headset-0x0a14.ts"
+    },
+    {
+      "id": "corsair/corsair-void-pro-headset-0x0a17",
+      "name": "Corsair Void Pro Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a17"
+      ],
+      "path": "devices/corsair/corsair-void-pro-headset-0x0a17.ts"
+    },
+    {
+      "id": "corsair/corsair-void-pro-headset-0x0a19",
+      "name": "Corsair Void Pro Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a19"
+      ],
+      "path": "devices/corsair/corsair-void-pro-headset-0x0a19.ts"
+    },
+    {
+      "id": "corsair/corsair-void-pro-headset-0x0a1a",
+      "name": "Corsair Void Pro Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a1a"
+      ],
+      "path": "devices/corsair/corsair-void-pro-headset-0x0a1a.ts"
+    },
+    {
+      "id": "corsair/corsair-void-pro-headset-0x0a1d",
+      "name": "Corsair Void Pro Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:0a1d"
+      ],
+      "path": "devices/corsair/corsair-void-pro-headset-0x0a1d.ts"
+    },
+    {
+      "id": "corsair/corsair-void-pro-headset-0x1b23",
+      "name": "Corsair Void Pro Headset",
+      "vendor": "corsair",
+      "kind": "headset",
+      "usb": [
+        "1b1c:1b23"
+      ],
+      "path": "devices/corsair/corsair-void-pro-headset-0x1b23.ts"
+    },
+    {
+      "id": "creative-labs/creative-sound-blasterx-katana-soundbar",
+      "name": "Sound BlasterX Katana",
+      "vendor": "creative-labs",
+      "kind": "speaker",
+      "usb": [
+        "041e:3247"
+      ],
+      "path": "devices/creative-labs/creative-sound-blasterx-katana-soundbar.ts"
+    },
+    {
+      "id": "deepcool/deepcool-keyboard",
+      "name": "Deepcool Keyboard",
+      "vendor": "deepcool",
+      "kind": "keyboard",
+      "usb": [
+        "0416:b23c"
+      ],
+      "path": "devices/deepcool/deepcool-keyboard.ts"
+    },
+    {
+      "id": "evga/x-15-mouse",
+      "name": "EVGA X15 Mouse",
+      "vendor": "evga",
+      "kind": "mouse",
+      "usb": [
+        "3842:2415"
+      ],
+      "path": "devices/evga/x-15-mouse.ts"
+    },
+    {
+      "id": "evga/x-17-mouse",
+      "name": "EVGA X17 Mouse",
+      "vendor": "evga",
+      "kind": "mouse",
+      "usb": [
+        "3842:240d"
+      ],
+      "path": "devices/evga/x-17-mouse.ts"
+    },
+    {
+      "id": "evga/z-15-keyboard-0x260e-iso",
+      "name": "EVGA Z15 Keyboard",
+      "vendor": "evga",
+      "kind": "keyboard",
+      "usb": [
+        "3842:260e"
+      ],
+      "path": "devices/evga/z-15-keyboard-0x260e-iso.ts"
+    },
+    {
+      "id": "evga/z-15-keyboard-ansi",
+      "name": "EVGA Z15 Keyboard",
+      "vendor": "evga",
+      "kind": "keyboard",
+      "usb": [
+        "3842:2608"
+      ],
+      "path": "devices/evga/z-15-keyboard-ansi.ts"
+    },
+    {
+      "id": "evga/z-20-iso-keyboard",
+      "name": "EVGA Z20 Keyboard",
+      "vendor": "evga",
+      "kind": "keyboard",
+      "usb": [
+        "3842:2610"
+      ],
+      "path": "devices/evga/z-20-iso-keyboard.ts"
+    },
+    {
+      "id": "evga/z-20-keyboard",
+      "name": "EVGA Z20 Keyboard",
+      "vendor": "evga",
+      "kind": "keyboard",
+      "usb": [
+        "3842:260a"
+      ],
+      "path": "devices/evga/z-20-keyboard.ts"
+    },
+    {
+      "id": "fnatic/fnatic-ministreak-keyboard",
+      "name": "Fnatic MiniSTREAK",
+      "vendor": "fnatic",
+      "kind": "keyboard",
+      "usb": [
+        "2f0e:0102"
+      ],
+      "path": "devices/fnatic/fnatic-ministreak-keyboard.ts"
+    },
+    {
+      "id": "fnatic/fnatic-ministreak-speed-keyboard",
+      "name": "Fnatic MiniSTREAK Speed",
+      "vendor": "fnatic",
+      "kind": "keyboard",
+      "usb": [
+        "2f0e:0103"
+      ],
+      "path": "devices/fnatic/fnatic-ministreak-speed-keyboard.ts"
+    },
+    {
+      "id": "fnatic/fnatic-streak-keyboard",
+      "name": "Fnatic STREAK",
+      "vendor": "fnatic",
+      "kind": "keyboard",
+      "usb": [
+        "2f0e:0101"
+      ],
+      "path": "devices/fnatic/fnatic-streak-keyboard.ts"
+    },
+    {
+      "id": "fnatic/fnatic-streak60-keyboard",
+      "name": "Fnatic STREAK65",
+      "vendor": "fnatic",
+      "kind": "keyboard",
+      "usb": [
+        "2f0e:0105"
+      ],
+      "path": "devices/fnatic/fnatic-streak60-keyboard.ts"
+    },
+    {
+      "id": "gigabyte/aorus-atc800",
+      "name": "Gigabyte Aorus ATC800",
+      "vendor": "gigabyte",
+      "kind": "other",
+      "usb": [
+        "1044:7a42"
+      ],
+      "path": "devices/gigabyte/aorus-atc800.ts"
+    },
+    {
+      "id": "gigabyte/aorus-liquid-cooler-360",
+      "name": "Gigabyte Aorus Liquid Cooler 360",
+      "vendor": "gigabyte",
+      "kind": "cooler",
+      "usb": [
+        "1044:7a46"
+      ],
+      "path": "devices/gigabyte/aorus-liquid-cooler-360.ts"
+    },
+    {
+      "id": "gigabyte/gigabyte-motherboard-controller",
+      "name": "GIGABYTE Motherboard LED Controller",
+      "vendor": "gigabyte",
+      "kind": "motherboard",
+      "usb": [
+        "048d:5702",
+        "048d:8297"
+      ],
+      "path": "devices/gigabyte/gigabyte-motherboard-controller.ts"
+    },
+    {
+      "id": "glorious/glorious-model-d-wireless",
+      "name": "Glorious Model D Wireless",
+      "vendor": "glorious",
+      "kind": "mouse",
+      "usb": [
+        "258a:2025"
+      ],
+      "path": "devices/glorious/glorious-model-d-wireless.ts"
+    },
+    {
+      "id": "glorious/glorious-model-d-wireless-0x2023",
+      "name": "Glorious Model D Wireless",
+      "vendor": "glorious",
+      "kind": "mouse",
+      "usb": [
+        "258a:2023"
+      ],
+      "path": "devices/glorious/glorious-model-d-wireless-0x2023.ts"
+    },
+    {
+      "id": "glorious/glorious-model-d-wireless-wired",
+      "name": "Glorious Model D Wireless - Wired ",
+      "vendor": "glorious",
+      "kind": "mouse",
+      "usb": [
+        "258a:2014"
+      ],
+      "path": "devices/glorious/glorious-model-d-wireless-wired.ts"
+    },
+    {
+      "id": "glorious/glorious-model-d-wireless-wired-0x2012",
+      "name": "Glorious Model D Wireless - Wired ",
+      "vendor": "glorious",
+      "kind": "mouse",
+      "usb": [
+        "258a:2012"
+      ],
+      "path": "devices/glorious/glorious-model-d-wireless-wired-0x2012.ts"
+    },
+    {
+      "id": "glorious/glorious-model-o-wireless",
+      "name": "Glorious Model O Wireless",
+      "vendor": "glorious",
+      "kind": "mouse",
+      "usb": [
+        "258a:2022",
+        "258a:2024"
+      ],
+      "path": "devices/glorious/glorious-model-o-wireless.ts"
+    },
+    {
+      "id": "glorious/glorious-model-o-wireless-wired",
+      "name": "Glorious Model O Wireless - Wired ",
+      "vendor": "glorious",
+      "kind": "mouse",
+      "usb": [
+        "258a:2011",
+        "258a:2013"
+      ],
+      "path": "devices/glorious/glorious-model-o-wireless-wired.ts"
+    },
+    {
+      "id": "hyperx/alloy-origins-core",
+      "name": "HyperX Alloy Origins Core",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "0951:16e6",
+        "03f0:098f"
+      ],
+      "path": "devices/hyperx/alloy-origins-core.ts"
+    },
+    {
+      "id": "hyperx/duocast",
+      "name": "HyperX DuoCast",
+      "vendor": "hyperx",
+      "kind": "microphone",
+      "usb": [
+        "03f0:098c"
+      ],
+      "path": "devices/hyperx/duocast.ts"
+    },
+    {
+      "id": "hyperx/hyperx-alloy-elite",
+      "name": "HyperX Alloy Elite RGB",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "0951:16be"
+      ],
+      "path": "devices/hyperx/hyperx-alloy-elite.ts"
+    },
+    {
+      "id": "hyperx/hyperx-alloy-elite-2",
+      "name": "HyperX Elite 2 RGB",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "0951:1711"
+      ],
+      "path": "devices/hyperx/hyperx-alloy-elite-2.ts"
+    },
+    {
+      "id": "hyperx/hyperx-alloy-elite-2-keyboard-alt-pid",
+      "name": "HyperX Elite 2 RGB",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "03f0:058f"
+      ],
+      "path": "devices/hyperx/hyperx-alloy-elite-2-keyboard-alt-pid.ts"
+    },
+    {
+      "id": "hyperx/hyperx-alloy-fps-rgb",
+      "name": "HyperX Alloy FPS RGB",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "0951:16dc"
+      ],
+      "path": "devices/hyperx/hyperx-alloy-fps-rgb.ts"
+    },
+    {
+      "id": "hyperx/hyperx-alloy-origins",
+      "name": "HyperX Alloy Origins",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "0951:16e5"
+      ],
+      "path": "devices/hyperx/hyperx-alloy-origins.ts"
+    },
+    {
+      "id": "hyperx/hyperx-alloy-origins-0x03f0-0x0591",
+      "name": "HyperX Alloy Origins",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "03f0:0591"
+      ],
+      "path": "devices/hyperx/hyperx-alloy-origins-0x03f0-0x0591.ts"
+    },
+    {
+      "id": "hyperx/hyperx-alloy-origins-60",
+      "name": "HyperX Alloy Origins 60",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "0951:1734"
+      ],
+      "path": "devices/hyperx/hyperx-alloy-origins-60.ts"
+    },
+    {
+      "id": "hyperx/hyperx-alloy-origins-60-0c8e",
+      "name": "HyperX Alloy Origins 60",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "03f0:0c8e"
+      ],
+      "path": "devices/hyperx/hyperx-alloy-origins-60-0c8e.ts"
+    },
+    {
+      "id": "hyperx/hyperx-alloy-origins-65",
+      "name": "HyperX Alloy Origins 65",
+      "vendor": "hyperx",
+      "kind": "keyboard",
+      "usb": [
+        "03f0:038f"
+      ],
+      "path": "devices/hyperx/hyperx-alloy-origins-65.ts"
+    },
+    {
+      "id": "hyperx/hyperx-cloud-flight",
+      "name": "HyperX Cloud Flight",
+      "vendor": "hyperx",
+      "kind": "headset",
+      "usb": [
+        "0951:16c4",
+        "0951:1723"
+      ],
+      "path": "devices/hyperx/hyperx-cloud-flight.ts"
+    },
+    {
+      "id": "hyperx/hyperx-fury-ultra",
+      "name": "HyperX Fury Ultra",
+      "vendor": "hyperx",
+      "kind": "mousepad",
+      "usb": [
+        "0951:1705"
+      ],
+      "path": "devices/hyperx/hyperx-fury-ultra.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-core",
+      "name": "HyperX PulseFire Core",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "0951:16de"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-core.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-core-0x03f0",
+      "name": "HyperX PulseFire Core",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "03f0:0d8f"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-core-0x03f0.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-dart-wireless-wired-mode",
+      "name": "HyperX PulseFire Dart Wired Mode",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "0951:16e2"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-dart-wireless-wired-mode.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-dart-wireless-wireless-mode",
+      "name": "HyperX PulseFire Dart Wireless Mode",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "0951:16e1"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-dart-wireless-wireless-mode.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-dart-wireless-wireless-mode-03f0",
+      "name": "HyperX PulseFire Dart Wireless Mode",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "03f0:068e"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-dart-wireless-wireless-mode-03f0.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-fps-pro",
+      "name": "HyperX PulseFire FPS Pro",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "0951:1729",
+        "0951:16d7"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-fps-pro.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-mat",
+      "name": "HyperX PulseFire Mat",
+      "vendor": "hyperx",
+      "kind": "mousepad",
+      "usb": [
+        "03f0:0f8d"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-mat.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-mat-kingston",
+      "name": "HyperX PulseFire Mat",
+      "vendor": "hyperx",
+      "kind": "mousepad",
+      "usb": [
+        "0951:1741"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-mat-kingston.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-raid",
+      "name": "HyperX PulseFire Raid",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "0951:16e4"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-raid.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-surge",
+      "name": "HyperX PulseFire Surge",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "0951:16d3"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-surge.ts"
+    },
+    {
+      "id": "hyperx/hyperx-pulsefire-surge-0x03f0-mouse",
+      "name": "HyperX PulseFire Surge",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "03f0:0490"
+      ],
+      "path": "devices/hyperx/hyperx-pulsefire-surge-0x03f0-mouse.ts"
+    },
+    {
+      "id": "hyperx/hyperx-puslefire-haste",
+      "name": "HyperX Pulsefire Haste",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "0951:1727"
+      ],
+      "path": "devices/hyperx/hyperx-puslefire-haste.ts"
+    },
+    {
+      "id": "hyperx/hyperx-puslefire-haste-0x03f0-0x0f8f",
+      "name": "HyperX Pulsefire Haste",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "03f0:0f8f"
+      ],
+      "path": "devices/hyperx/hyperx-puslefire-haste-0x03f0-0x0f8f.ts"
+    },
+    {
+      "id": "hyperx/hyperx-puslefire-haste-wireless-mouse",
+      "name": "HyperX Pulsefire Haste Wireless",
+      "vendor": "hyperx",
+      "kind": "mouse",
+      "usb": [
+        "03f0:048e",
+        "03f0:028e"
+      ],
+      "path": "devices/hyperx/hyperx-puslefire-haste-wireless-mouse.ts"
+    },
+    {
+      "id": "hyperx/quadcast-s",
+      "name": "HyperX QuadCast S",
+      "vendor": "hyperx",
+      "kind": "microphone",
+      "usb": [
+        "0951:171f",
+        "03f0:028c",
+        "03f0:0294",
+        "03f0:048c",
+        "03f0:068c",
+        "03f0:0d8b",
+        "03f0:0f8b"
+      ],
+      "path": "devices/hyperx/quadcast-s.ts"
+    },
+    {
+      "id": "lenovo/lenovo-legion-5-pro-keyboard",
+      "name": "Lenovo Legion 5 Pro Keyboard",
+      "vendor": "lenovo",
+      "kind": "laptop",
+      "usb": [
+        "048d:c975",
+        "048d:c965",
+        "048d:c955"
+      ],
+      "path": "devices/lenovo/lenovo-legion-5-pro-keyboard.ts"
+    },
+    {
+      "id": "lg/lg-ultragear-27gn950",
+      "name": "LG UltraGear 27GN950",
+      "vendor": "lg",
+      "kind": "monitor",
+      "usb": [
+        "043e:9a8a"
+      ],
+      "path": "devices/lg/lg-ultragear-27gn950.ts"
+    },
+    {
+      "id": "lg/lg-ultragear-38gl950g",
+      "name": "LG UltraGear 38GL950G",
+      "vendor": "lg",
+      "kind": "monitor",
+      "usb": [
+        "043e:9a57"
+      ],
+      "path": "devices/lg/lg-ultragear-38gl950g.ts"
+    },
+    {
+      "id": "lian-li/lian-li-uni-fans",
+      "name": "Lian Li Uni Fan Controller",
+      "vendor": "lian-li",
+      "kind": "cooler",
+      "usb": [
+        "0cf2:7750"
+      ],
+      "path": "devices/lian-li/lian-li-uni-fans.ts"
+    },
+    {
+      "id": "lian-li/lian-li-uni-fans-al-1-1",
+      "name": "Lian Li Uni Fan Controller AL 1.1",
+      "vendor": "lian-li",
+      "kind": "cooler",
+      "usb": [
+        "0cf2:a101"
+      ],
+      "path": "devices/lian-li/lian-li-uni-fans-al-1-1.ts"
+    },
+    {
+      "id": "lian-li/lian-li-uni-fans-sl-1-2",
+      "name": "Lian Li Uni Fan Controller SL 1.2",
+      "vendor": "lian-li",
+      "kind": "cooler",
+      "usb": [
+        "0cf2:a100"
+      ],
+      "path": "devices/lian-li/lian-li-uni-fans-sl-1-2.ts"
+    },
+    {
+      "id": "lian-li/lianli-sl-infinity-v0-8",
+      "name": "Lian Li Uni Fan Controller SL Infinity V0.8",
+      "vendor": "lian-li",
+      "kind": "keyboard",
+      "usb": [
+        "0cf2:a102"
+      ],
+      "path": "devices/lian-li/lianli-sl-infinity-v0-8.ts"
+    },
+    {
+      "id": "lian-li/lianli-strimer-controller",
+      "name": "LianLi L-Connect 3 Strimer Controller",
+      "vendor": "lian-li",
+      "kind": "controller",
+      "usb": [
+        "0cf2:a200"
+      ],
+      "path": "devices/lian-li/lianli-strimer-controller.ts"
+    },
+    {
+      "id": "logitech/logitech-g19-keyboard",
+      "name": "Logitech G19",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c229"
+      ],
+      "path": "devices/logitech/logitech-g19-keyboard.ts"
+    },
+    {
+      "id": "logitech/logitech-g213-keyboard",
+      "name": "Logitech G213",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c336"
+      ],
+      "path": "devices/logitech/logitech-g213-keyboard.ts"
+    },
+    {
+      "id": "logitech/logitech-g402-hyperion-mouse",
+      "name": "Logitech G402 Hyperion",
+      "vendor": "logitech",
+      "kind": "mouse",
+      "usb": [
+        "046d:c07e"
+      ],
+      "path": "devices/logitech/logitech-g402-hyperion-mouse.ts"
+    },
+    {
+      "id": "logitech/logitech-g410-keyboard",
+      "name": "Logitech G410 Atlas Spectrum",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c330"
+      ],
+      "path": "devices/logitech/logitech-g410-keyboard.ts"
+    },
+    {
+      "id": "logitech/logitech-g413-keyboard",
+      "name": "Logitech G413",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c33a"
+      ],
+      "path": "devices/logitech/logitech-g413-keyboard.ts"
+    },
+    {
+      "id": "logitech/logitech-g512-se-keyboard",
+      "name": "Logitech G512 SE",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c342"
+      ],
+      "path": "devices/logitech/logitech-g512-se-keyboard.ts"
+    },
+    {
+      "id": "logitech/logitech-g513-keyboard",
+      "name": "Logitech G513 Lightsync",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c33c"
+      ],
+      "path": "devices/logitech/logitech-g513-keyboard.ts"
+    },
+    {
+      "id": "logitech/logitech-g560-speakers",
+      "name": "Logitech G560 Gaming Speakers",
+      "vendor": "logitech",
+      "kind": "speaker",
+      "usb": [
+        "046d:0a78"
+      ],
+      "path": "devices/logitech/logitech-g560-speakers.ts"
+    },
+    {
+      "id": "logitech/logitech-g600-mouse",
+      "name": "Logitech G600 Mouse",
+      "vendor": "logitech",
+      "kind": "mouse",
+      "usb": [
+        "046d:c24a"
+      ],
+      "path": "devices/logitech/logitech-g600-mouse.ts"
+    },
+    {
+      "id": "logitech/logitech-g633-headset",
+      "name": "Logitech G633 Headset",
+      "vendor": "logitech",
+      "kind": "headset",
+      "usb": [
+        "046d:0a5c"
+      ],
+      "path": "devices/logitech/logitech-g633-headset.ts"
+    },
+    {
+      "id": "logitech/logitech-g635-headset",
+      "name": "Logitech G635 Lightsync Headset",
+      "vendor": "logitech",
+      "kind": "headset",
+      "usb": [
+        "046d:0a89"
+      ],
+      "path": "devices/logitech/logitech-g635-headset.ts"
+    },
+    {
+      "id": "logitech/logitech-g733-headset",
+      "name": "Logitech G733 Headset",
+      "vendor": "logitech",
+      "kind": "headset",
+      "usb": [
+        "046d:0ab5",
+        "046d:0afe"
+      ],
+      "path": "devices/logitech/logitech-g733-headset.ts"
+    },
+    {
+      "id": "logitech/logitech-g810-keyboard",
+      "name": "Logitech G810",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c331"
+      ],
+      "path": "devices/logitech/logitech-g810-keyboard.ts"
+    },
+    {
+      "id": "logitech/logitech-g810-keyboard-alt-pid",
+      "name": "Logitech G810",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c337"
+      ],
+      "path": "devices/logitech/logitech-g810-keyboard-alt-pid.ts"
+    },
+    {
+      "id": "logitech/logitech-g815-keyboard",
+      "name": "Logitech G815 Lightsync",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c33f"
+      ],
+      "path": "devices/logitech/logitech-g815-keyboard.ts"
+    },
+    {
+      "id": "logitech/logitech-g910-keyboard",
+      "name": "Logitech G910",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c335",
+        "046d:c32b"
+      ],
+      "path": "devices/logitech/logitech-g910-keyboard.ts"
+    },
+    {
+      "id": "logitech/logitech-g933-headset",
+      "name": "Logitech G933 Artemis Headset",
+      "vendor": "logitech",
+      "kind": "headset",
+      "usb": [
+        "046d:0a5b"
+      ],
+      "path": "devices/logitech/logitech-g933-headset.ts"
+    },
+    {
+      "id": "logitech/logitech-g935-headset",
+      "name": "Logitech G935 Lightsync Headset",
+      "vendor": "logitech",
+      "kind": "headset",
+      "usb": [
+        "046d:0a87"
+      ],
+      "path": "devices/logitech/logitech-g935-headset.ts"
+    },
+    {
+      "id": "logitech/logitech-pro-tkl-keyboard",
+      "name": "Logitech Pro TKL",
+      "vendor": "logitech",
+      "kind": "keyboard",
+      "usb": [
+        "046d:c339"
+      ],
+      "path": "devices/logitech/logitech-pro-tkl-keyboard.ts"
+    },
+    {
+      "id": "mountain/mountain-everest-60",
+      "name": "Mountain Everest 60 Keyboard",
+      "vendor": "mountain",
+      "kind": "keyboard",
+      "usb": [
+        "3282:0005"
+      ],
+      "path": "devices/mountain/mountain-everest-60.ts"
+    },
+    {
+      "id": "mountain/mountain-everest-max",
+      "name": "Mountain Everest Max Keyboard",
+      "vendor": "mountain",
+      "kind": "keyboard",
+      "usb": [
+        "3282:0001"
+      ],
+      "path": "devices/mountain/mountain-everest-max.ts"
+    },
+    {
+      "id": "mountain/mountain-macropad",
+      "name": "Mountain Macropad",
+      "vendor": "mountain",
+      "kind": "keyboard",
+      "usb": [
+        "3282:0008"
+      ],
+      "path": "devices/mountain/mountain-macropad.ts"
+    },
+    {
+      "id": "mountain/mountain-makalu-67-mouse",
+      "name": "Mountain Makalu 67",
+      "vendor": "mountain",
+      "kind": "mouse",
+      "usb": [
+        "3282:0003"
+      ],
+      "path": "devices/mountain/mountain-makalu-67-mouse.ts"
+    },
+    {
+      "id": "msi/apache-gs63-keyboard",
+      "name": "MSI GS63 Keyboard",
+      "vendor": "msi",
+      "kind": "keyboard",
+      "usb": [
+        "1770:ff00"
+      ],
+      "path": "devices/msi/apache-gs63-keyboard.ts"
+    },
+    {
+      "id": "msi/msi-monitor-controller",
+      "name": "MSI Monitor Controller",
+      "vendor": "msi",
+      "kind": "monitor",
+      "usb": [
+        "1462:3fa4"
+      ],
+      "path": "devices/msi/msi-monitor-controller.ts"
+    },
+    {
+      "id": "msi/msi-motherboard-controller-0x1720",
+      "name": "MSI Mystic Light Controller (162 Byte)",
+      "vendor": "msi",
+      "kind": "motherboard",
+      "usb": [
+        "1462:1720"
+      ],
+      "path": "devices/msi/msi-motherboard-controller-0x1720.ts"
+    },
+    {
+      "id": "msi/msi-motherboard-controller-0x7b17",
+      "name": "MSI Mystic Light Controller (162 Byte)",
+      "vendor": "msi",
+      "kind": "motherboard",
+      "usb": [
+        "1462:7b17"
+      ],
+      "path": "devices/msi/msi-motherboard-controller-0x7b17.ts"
+    },
+    {
+      "id": "msi/msi-motherboard-controller-0x7b18",
+      "name": "MSI Mystic Light Controller (162 Byte)",
+      "vendor": "msi",
+      "kind": "motherboard",
+      "usb": [
+        "1462:7b18"
+      ],
+      "path": "devices/msi/msi-motherboard-controller-0x7b18.ts"
+    },
+    {
+      "id": "msi/msi-motherboard-controller-0x7b85",
+      "name": "MSI B450 GAMING PRO CARBON AC (162 Byte)",
+      "vendor": "msi",
+      "kind": "motherboard",
+      "usb": [
+        "1462:7b85"
+      ],
+      "path": "devices/msi/msi-motherboard-controller-0x7b85.ts"
+    },
+    {
+      "id": "msi/msi-motherboard-controller-0xb926",
+      "name": "MSI Mystic Light Controller (162 Byte)",
+      "vendor": "msi",
+      "kind": "motherboard",
+      "usb": [
+        "1462:b926"
+      ],
+      "path": "devices/msi/msi-motherboard-controller-0xb926.ts"
+    },
+    {
+      "id": "msi/mystic-light-185",
+      "name": "MSI Mystic Light (185 byte)",
+      "vendor": "msi",
+      "kind": "motherboard",
+      "usb": [
+        "1462:7c56"
+      ],
+      "path": "devices/msi/mystic-light-185.ts"
+    },
+    {
+      "id": "nzxt/nzxt-function-keyboard",
+      "name": "NZXT Function",
+      "vendor": "nzxt",
+      "kind": "keyboard",
+      "usb": [
+        "1e71:2103",
+        "1e71:2106"
+      ],
+      "path": "devices/nzxt/nzxt-function-keyboard.ts"
+    },
+    {
+      "id": "nzxt/nzxt-function-minitkl-keyboard",
+      "name": "NZXT Function MiniTKL",
+      "vendor": "nzxt",
+      "kind": "keyboard",
+      "usb": [
+        "1e71:2105",
+        "1e71:2108"
+      ],
+      "path": "devices/nzxt/nzxt-function-minitkl-keyboard.ts"
+    },
+    {
+      "id": "nzxt/nzxt-function-tkl-iso-keyboard",
+      "name": "NZXT Function TKL",
+      "vendor": "nzxt",
+      "kind": "keyboard",
+      "usb": [
+        "1e71:2107"
+      ],
+      "path": "devices/nzxt/nzxt-function-tkl-iso-keyboard.ts"
+    },
+    {
+      "id": "nzxt/nzxt-function-tkl-keyboard",
+      "name": "NZXT Function TKL",
+      "vendor": "nzxt",
+      "kind": "keyboard",
+      "usb": [
+        "1e71:2104"
+      ],
+      "path": "devices/nzxt/nzxt-function-tkl-keyboard.ts"
+    },
+    {
+      "id": "nzxt/nzxt-kraken-m2-aio",
+      "name": "NZXT Kraken M2",
+      "vendor": "nzxt",
+      "kind": "cooler",
+      "usb": [
+        "1e71:1715"
+      ],
+      "path": "devices/nzxt/nzxt-kraken-m2-aio.ts"
+    },
+    {
+      "id": "nzxt/nzxt-kraken-x2-aio",
+      "name": "NZXT Kraken X2",
+      "vendor": "nzxt",
+      "kind": "cooler",
+      "usb": [
+        "1e71:170e"
+      ],
+      "path": "devices/nzxt/nzxt-kraken-x2-aio.ts"
+    },
+    {
+      "id": "nzxt/nzxt-kraken-x3-aio",
+      "name": "NZXT Kraken X3",
+      "vendor": "nzxt",
+      "kind": "cooler",
+      "usb": [
+        "1e71:2007",
+        "1e71:2014"
+      ],
+      "path": "devices/nzxt/nzxt-kraken-x3-aio.ts"
+    },
+    {
+      "id": "nzxt/nzxt-kraken-z3-aio",
+      "name": "NZXT Kraken Z3",
+      "vendor": "nzxt",
+      "kind": "cooler",
+      "usb": [
+        "1e71:3008"
+      ],
+      "path": "devices/nzxt/nzxt-kraken-z3-aio.ts"
+    },
+    {
+      "id": "nzxt/nzxt-lift-mouse",
+      "name": "NZXT Lift",
+      "vendor": "nzxt",
+      "kind": "mouse",
+      "usb": [
+        "1e71:2100"
+      ],
+      "path": "devices/nzxt/nzxt-lift-mouse.ts"
+    },
+    {
+      "id": "nzxt/vertagear-rgb-led-upgrade-kits",
+      "name": "Vertagear RGB LED Upgrade Kits",
+      "vendor": "nzxt",
+      "kind": "controller",
+      "usb": [
+        "1e71:2004"
+      ],
+      "path": "devices/nzxt/vertagear-rgb-led-upgrade-kits.ts"
+    },
+    {
+      "id": "patriot/v380-headset",
+      "name": "Patriot Viper V380 Headset",
+      "vendor": "patriot",
+      "kind": "headset",
+      "usb": [
+        "260d:2002"
+      ],
+      "path": "devices/patriot/v380-headset.ts"
+    },
+    {
+      "id": "qmk/feker-ik75",
+      "name": "Feker IK75 (QMK/VIA)",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "f2e7:1226"
+      ],
+      "path": "devices/qmk/feker-ik75.ts"
+    },
+    {
+      "id": "qmk/freja-65-qmk-keyboard",
+      "name": "Freja 65 Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "5453:0067"
+      ],
+      "path": "devices/qmk/freja-65-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/gmmk-2-65-ansi-qmk-keyboard",
+      "name": "GMMK 2 65% ANSI QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "320f:5045"
+      ],
+      "path": "devices/qmk/gmmk-2-65-ansi-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/gmmk-2-65-iso-qmk-keyboard",
+      "name": "GMMK 2 65% ISO QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "320f:504a"
+      ],
+      "path": "devices/qmk/gmmk-2-65-iso-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/gmmk-2-96-ansi-qmk-keyboard",
+      "name": "GMMK 2 96% ANSI QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "320f:504b",
+        "320f:505b"
+      ],
+      "path": "devices/qmk/gmmk-2-96-ansi-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/gmmk-2-96-iso-qmk-keyboard",
+      "name": "GMMK 2 96% ISO QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "320f:505a"
+      ],
+      "path": "devices/qmk/gmmk-2-96-iso-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/gmmk-pro-qmk-keyboard",
+      "name": "Glorious GMMK Pro QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "320f:5044"
+      ],
+      "path": "devices/qmk/gmmk-pro-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/kbdfans-kbd67-v2-qmk-keyboard",
+      "name": "KBDFans KBD67",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "4b42:1225"
+      ],
+      "path": "devices/qmk/kbdfans-kbd67-v2-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-k10pro-qmk-keyboard",
+      "name": "Keychron K10 Pro QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:02a0"
+      ],
+      "path": "devices/qmk/keychron-k10pro-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-k2pro-qmk-keyboard",
+      "name": "Keychron K2 Pro QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0220"
+      ],
+      "path": "devices/qmk/keychron-k2pro-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-k8-tkl-qmk-keyboard",
+      "name": "Keychron K8 TKL QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:fe0f"
+      ],
+      "path": "devices/qmk/keychron-k8-tkl-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-k8pro-qmk-keyboard",
+      "name": "Keychron K8 Pro QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0280"
+      ],
+      "path": "devices/qmk/keychron-k8pro-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-q0-qmk-keyboard",
+      "name": "Keychron Q0 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0130"
+      ],
+      "path": "devices/qmk/keychron-q0-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-q1-qmk-keyboard",
+      "name": "Keychron Q1 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0107",
+        "3434:0109"
+      ],
+      "path": "devices/qmk/keychron-q1-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-q12-qmk-keyboard",
+      "name": "Keychron Q12 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:01d1"
+      ],
+      "path": "devices/qmk/keychron-q12-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-q5-qmk-keyboard",
+      "name": "Keychron Q5 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0151"
+      ],
+      "path": "devices/qmk/keychron-q5-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-q6-qmk-keyboard",
+      "name": "Keychron Q6 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0160",
+        "3434:0161",
+        "3434:0162",
+        "3434:0163"
+      ],
+      "path": "devices/qmk/keychron-q6-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-v1-qmk-keyboard",
+      "name": "Keychron V1 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0310",
+        "3434:0311"
+      ],
+      "path": "devices/qmk/keychron-v1-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-v2-qmk-keyboard",
+      "name": "Keychron V2 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0320",
+        "3434:0321"
+      ],
+      "path": "devices/qmk/keychron-v2-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-v3-qmk-keyboard",
+      "name": "Keychron V3 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0331"
+      ],
+      "path": "devices/qmk/keychron-v3-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-v5-qmk-keyboard",
+      "name": "Keychron V5 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0351"
+      ],
+      "path": "devices/qmk/keychron-v5-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/keychron-v6-qmk-keyboard",
+      "name": "Keychron V6 QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "3434:0361"
+      ],
+      "path": "devices/qmk/keychron-v6-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/massdrop-ctrl-qmk-keyboard",
+      "name": "Massdrop CTRL QMK Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "04d8:eed2"
+      ],
+      "path": "devices/qmk/massdrop-ctrl-qmk-keyboard.ts"
+    },
+    {
+      "id": "qmk/redragon-k556-k582-keyboard-qmk",
+      "name": "Redragon K556/K582 Keyboard",
+      "vendor": "qmk",
+      "kind": "keyboard",
+      "usb": [
+        "0000:0000"
+      ],
+      "path": "devices/qmk/redragon-k556-k582-keyboard-qmk.ts"
+    },
+    {
+      "id": "rama/rama-m65b",
+      "name": "Rama Works M65-B",
+      "vendor": "rama",
+      "kind": "mouse",
+      "usb": [
+        "5241:065b"
+      ],
+      "path": "devices/rama/rama-m65b.ts"
+    },
+    {
+      "id": "razer/razer-addressable-rgb-controller",
+      "name": "Razer Addressable RGB Controller",
+      "vendor": "razer",
+      "kind": "controller",
+      "usb": [
+        "1532:0f1f"
+      ],
+      "path": "devices/razer/razer-addressable-rgb-controller.ts"
+    },
+    {
+      "id": "razer/razer-basestation-chroma-white",
+      "name": "Razer Base Station Chroma",
+      "vendor": "razer",
+      "kind": "other",
+      "usb": [
+        "1532:0f08"
+      ],
+      "path": "devices/razer/razer-basestation-chroma-white.ts"
+    },
+    {
+      "id": "razer/razer-basestation-v2",
+      "name": "Razer Base Station V2",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0f20"
+      ],
+      "path": "devices/razer/razer-basestation-v2.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-2019-keyboard",
+      "name": "Razer Blackwidow 2019",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0241"
+      ],
+      "path": "devices/razer/razer-blackwidow-2019-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-chroma-keyboard",
+      "name": "Razer Blackwidow Chroma",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0203"
+      ],
+      "path": "devices/razer/razer-blackwidow-chroma-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-chroma-v2-keyboard",
+      "name": "Razer Blackwidow Chroma V2",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0221"
+      ],
+      "path": "devices/razer/razer-blackwidow-chroma-v2-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-elite-keyboard",
+      "name": "Razer Blackwidow Elite",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0228"
+      ],
+      "path": "devices/razer/razer-blackwidow-elite-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-overwatch-keyboard",
+      "name": "Razer Blackwidow Chroma Overwatch",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0211"
+      ],
+      "path": "devices/razer/razer-blackwidow-overwatch-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-t-chroma-keyboard",
+      "name": "Razer Blackwidow T Chroma",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0209"
+      ],
+      "path": "devices/razer/razer-blackwidow-t-chroma-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-ultimate-2013-2014-keyboard",
+      "name": "Razer Blackwidow Ultimate 2013/2014",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:011a"
+      ],
+      "path": "devices/razer/razer-blackwidow-ultimate-2013-2014-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-v3-keyboard",
+      "name": "Razer Blackwidow V3",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:024e"
+      ],
+      "path": "devices/razer/razer-blackwidow-v3-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-v3-mini-keyboard-wired",
+      "name": "Razer Blackwidow V3 Mini",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0258"
+      ],
+      "path": "devices/razer/razer-blackwidow-v3-mini-keyboard-wired.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-v3-mini-keyboard-wireless",
+      "name": "Razer Blackwidow V3 Mini",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0271"
+      ],
+      "path": "devices/razer/razer-blackwidow-v3-mini-keyboard-wireless.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-v3-pro",
+      "name": "Razer Blackwidow V3 Pro",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:025a"
+      ],
+      "path": "devices/razer/razer-blackwidow-v3-pro.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-v3-pro-wireless-mode",
+      "name": "Razer Blackwidow V3 Pro Wireless Mode",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:025c"
+      ],
+      "path": "devices/razer/razer-blackwidow-v3-pro-wireless-mode.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-v3-tkl-keyboard",
+      "name": "Razer Blackwidow V3 TKL",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0a24"
+      ],
+      "path": "devices/razer/razer-blackwidow-v3-tkl-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-v4-pro",
+      "name": "Razer Blackwidow V4 Pro",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:028d"
+      ],
+      "path": "devices/razer/razer-blackwidow-v4-pro.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-x-chroma-keyboard",
+      "name": "Razer Blackwidow X Chroma",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0216"
+      ],
+      "path": "devices/razer/razer-blackwidow-x-chroma-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-blackwidow-x-tournament-chroma-full-keyboard",
+      "name": "Razer Blackwidow X Tournament Chroma",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:021a"
+      ],
+      "path": "devices/razer/razer-blackwidow-x-tournament-chroma-full-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-charging-pad",
+      "name": "Razer Charging Pad",
+      "vendor": "razer",
+      "kind": "other",
+      "usb": [
+        "1532:0f26"
+      ],
+      "path": "devices/razer/razer-charging-pad.ts"
+    },
+    {
+      "id": "razer/razer-chroma-hdk-lighting-controller",
+      "name": "Razer Chroma HDK",
+      "vendor": "razer",
+      "kind": "controller",
+      "usb": [
+        "1532:0f09"
+      ],
+      "path": "devices/razer/razer-chroma-hdk-lighting-controller.ts"
+    },
+    {
+      "id": "razer/razer-chroma-light-strip-set",
+      "name": "Razer Chroma Light Strip Set",
+      "vendor": "razer",
+      "kind": "controller",
+      "usb": [
+        "1532:0f2c"
+      ],
+      "path": "devices/razer/razer-chroma-light-strip-set.ts"
+    },
+    {
+      "id": "razer/razer-chroma-lighting-kit",
+      "name": "Razer Chroma Lighting Kit",
+      "vendor": "razer",
+      "kind": "controller",
+      "usb": [
+        "1532:0f0e"
+      ],
+      "path": "devices/razer/razer-chroma-lighting-kit.ts"
+    },
+    {
+      "id": "razer/razer-cynosa-chroma-keyboard",
+      "name": "Razer Cynosa Chroma",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:022a"
+      ],
+      "path": "devices/razer/razer-cynosa-chroma-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-cynosa-lite-keyboard",
+      "name": "Razer Cynosa Lite",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:023f"
+      ],
+      "path": "devices/razer/razer-cynosa-lite-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-cynosa-v2-keyboard",
+      "name": "Razer Cynosa V2",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:025e"
+      ],
+      "path": "devices/razer/razer-cynosa-v2-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-deathadder-essential-mouse",
+      "name": "Razer Deathadder Essential",
+      "vendor": "razer",
+      "kind": "mouse",
+      "usb": [
+        "1532:0098"
+      ],
+      "path": "devices/razer/razer-deathadder-essential-mouse.ts"
+    },
+    {
+      "id": "razer/razer-deathadder-essential-mouse-0x006e",
+      "name": "Razer Deathadder Essential",
+      "vendor": "razer",
+      "kind": "mouse",
+      "usb": [
+        "1532:006e"
+      ],
+      "path": "devices/razer/razer-deathadder-essential-mouse-0x006e.ts"
+    },
+    {
+      "id": "razer/razer-deathstalker-v2-keyboard",
+      "name": "Razer Deathstalker V2",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0295"
+      ],
+      "path": "devices/razer/razer-deathstalker-v2-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-deathstalker-v2-pro-keyboard",
+      "name": "Razer Deathstalker V2 Pro",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0292"
+      ],
+      "path": "devices/razer/razer-deathstalker-v2-pro-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-deathstalker-v2-pro-tkl-keyboard",
+      "name": "Razer Deathstalker V2 Pro TKL Wired",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0298"
+      ],
+      "path": "devices/razer/razer-deathstalker-v2-pro-tkl-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-deathstalker-v2-pro-tkl-keyboard-wireless",
+      "name": "Razer Deathstalker V2 Pro TKL Wireless",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0296"
+      ],
+      "path": "devices/razer/razer-deathstalker-v2-pro-tkl-keyboard-wireless.ts"
+    },
+    {
+      "id": "razer/razer-deathstalker-v2-pro-wireless-keyboard",
+      "name": "Razer Blackwidow V3 Pro Wireless Mode",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0290"
+      ],
+      "path": "devices/razer/razer-deathstalker-v2-pro-wireless-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-firefly-mouse-pad",
+      "name": "Razer FireFly Hard Edition",
+      "vendor": "razer",
+      "kind": "mousepad",
+      "usb": [
+        "1532:0c00"
+      ],
+      "path": "devices/razer/razer-firefly-mouse-pad.ts"
+    },
+    {
+      "id": "razer/razer-firefly-v2-mouse-pad",
+      "name": "Razer FireFly V2",
+      "vendor": "razer",
+      "kind": "mousepad",
+      "usb": [
+        "1532:0c04"
+      ],
+      "path": "devices/razer/razer-firefly-v2-mouse-pad.ts"
+    },
+    {
+      "id": "razer/razer-goliathus-chroma-3xl-mouse-mat",
+      "name": "Razer Goliathus Chroma 3XL",
+      "vendor": "razer",
+      "kind": "mousepad",
+      "usb": [
+        "1532:0c06"
+      ],
+      "path": "devices/razer/razer-goliathus-chroma-3xl-mouse-mat.ts"
+    },
+    {
+      "id": "razer/razer-goliathus-chroma-mouse-pad",
+      "name": "Razer Goliathus Chroma",
+      "vendor": "razer",
+      "kind": "mousepad",
+      "usb": [
+        "1532:0c01"
+      ],
+      "path": "devices/razer/razer-goliathus-chroma-mouse-pad.ts"
+    },
+    {
+      "id": "razer/razer-goliathus-extended-chroma-mouse-pad",
+      "name": "Razer Goliathus Extended Chroma",
+      "vendor": "razer",
+      "kind": "mousepad",
+      "usb": [
+        "1532:0c02"
+      ],
+      "path": "devices/razer/razer-goliathus-extended-chroma-mouse-pad.ts"
+    },
+    {
+      "id": "razer/razer-hanbo-cooler",
+      "name": "Razer Hanbo AIO",
+      "vendor": "razer",
+      "kind": "cooler",
+      "usb": [
+        "1532:0f35"
+      ],
+      "path": "devices/razer/razer-hanbo-cooler.ts"
+    },
+    {
+      "id": "razer/razer-huntsman-elite-keyboard",
+      "name": "Razer Huntsman Elite",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0226"
+      ],
+      "path": "devices/razer/razer-huntsman-elite-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-huntsman-keyboard",
+      "name": "Razer Huntsman",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0227"
+      ],
+      "path": "devices/razer/razer-huntsman-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-huntsman-mini-keyboard",
+      "name": "Razer Huntsman Mini",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0257",
+        "1532:005e"
+      ],
+      "path": "devices/razer/razer-huntsman-mini-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-huntsman-te-keyboard",
+      "name": "Razer Huntsman TE",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0243"
+      ],
+      "path": "devices/razer/razer-huntsman-te-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-huntsman-v2-keyboard",
+      "name": "Razer Huntsman V2",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:026c"
+      ],
+      "path": "devices/razer/razer-huntsman-v2-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-huntsman-v2-optical-keyboard",
+      "name": "Razer Huntsman V2 Analog",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0266"
+      ],
+      "path": "devices/razer/razer-huntsman-v2-optical-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-huntsman-v2-tkl-keyboard",
+      "name": "Razer Huntsman V2 TKL",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:026b"
+      ],
+      "path": "devices/razer/razer-huntsman-v2-tkl-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-info-finder",
+      "name": "Razer Device Information Extractor",
+      "vendor": "razer",
+      "kind": "other",
+      "usb": [
+        "1532:0000"
+      ],
+      "path": "devices/razer/razer-info-finder.ts"
+    },
+    {
+      "id": "razer/razer-kraken-7-1-v2-headset",
+      "name": "Razer Kraken 7.1 V2",
+      "vendor": "razer",
+      "kind": "headset",
+      "usb": [
+        "1532:0510",
+        "1532:0504"
+      ],
+      "path": "devices/razer/razer-kraken-7-1-v2-headset.ts"
+    },
+    {
+      "id": "razer/razer-kraken-kitty-edition-headset",
+      "name": "Razer Kraken Kitty Edition",
+      "vendor": "razer",
+      "kind": "headset",
+      "usb": [
+        "1532:0f19"
+      ],
+      "path": "devices/razer/razer-kraken-kitty-edition-headset.ts"
+    },
+    {
+      "id": "razer/razer-kraken-ultimate-headset",
+      "name": "Razer Kraken Ultimate Edition",
+      "vendor": "razer",
+      "kind": "headset",
+      "usb": [
+        "1532:0527"
+      ],
+      "path": "devices/razer/razer-kraken-ultimate-headset.ts"
+    },
+    {
+      "id": "razer/razer-kraken-v3-headset",
+      "name": "Razer Kraken V3",
+      "vendor": "razer",
+      "kind": "headset",
+      "usb": [
+        "1532:0533",
+        "1532:0537",
+        "1532:0549"
+      ],
+      "path": "devices/razer/razer-kraken-v3-headset.ts"
+    },
+    {
+      "id": "razer/razer-laptop-stand-chroma",
+      "name": "Razer Laptop Stand Chroma",
+      "vendor": "razer",
+      "kind": "laptop",
+      "usb": [
+        "1532:0f0d"
+      ],
+      "path": "devices/razer/razer-laptop-stand-chroma.ts"
+    },
+    {
+      "id": "razer/razer-leviathan-v2-soundbar",
+      "name": "Razer Leviathan V2",
+      "vendor": "razer",
+      "kind": "speaker",
+      "usb": [
+        "1532:0532"
+      ],
+      "path": "devices/razer/razer-leviathan-v2-soundbar.ts"
+    },
+    {
+      "id": "razer/razer-leviathan-v2x-soundbar",
+      "name": "Razer Leviathan V2X",
+      "vendor": "razer",
+      "kind": "speaker",
+      "usb": [
+        "1532:054a"
+      ],
+      "path": "devices/razer/razer-leviathan-v2x-soundbar.ts"
+    },
+    {
+      "id": "razer/razer-lianli-case",
+      "name": "Razer Lian Li Case",
+      "vendor": "razer",
+      "kind": "controller",
+      "usb": [
+        "1532:0f13"
+      ],
+      "path": "devices/razer/razer-lianli-case.ts"
+    },
+    {
+      "id": "razer/razer-mamba-hyperflux-mouse",
+      "name": "Razer Mamba HyperFlux MousePad",
+      "vendor": "razer",
+      "kind": "mousepad",
+      "usb": [
+        "1532:0068"
+      ],
+      "path": "devices/razer/razer-mamba-hyperflux-mouse.ts"
+    },
+    {
+      "id": "razer/razer-mamba-te-mouse",
+      "name": "Razer Mamba TE",
+      "vendor": "razer",
+      "kind": "mouse",
+      "usb": [
+        "1532:0046"
+      ],
+      "path": "devices/razer/razer-mamba-te-mouse.ts"
+    },
+    {
+      "id": "razer/razer-mouse-bungee-v3",
+      "name": "Razer Mouse Bungee V3",
+      "vendor": "razer",
+      "kind": "mouse",
+      "usb": [
+        "1532:0f1d"
+      ],
+      "path": "devices/razer/razer-mouse-bungee-v3.ts"
+    },
+    {
+      "id": "razer/razer-mouse-dock",
+      "name": "Razer Mouse Dock",
+      "vendor": "razer",
+      "kind": "mouse",
+      "usb": [
+        "1532:007e"
+      ],
+      "path": "devices/razer/razer-mouse-dock.ts"
+    },
+    {
+      "id": "razer/razer-mouse-dock-pro",
+      "name": "Razer Mouse Dock Pro",
+      "vendor": "razer",
+      "kind": "mouse",
+      "usb": [
+        "1532:00a4"
+      ],
+      "path": "devices/razer/razer-mouse-dock-pro.ts"
+    },
+    {
+      "id": "razer/razer-nari-essential-headset-wired",
+      "name": "Razer Nari Essential",
+      "vendor": "razer",
+      "kind": "headset",
+      "usb": [
+        "1532:051f"
+      ],
+      "path": "devices/razer/razer-nari-essential-headset-wired.ts"
+    },
+    {
+      "id": "razer/razer-nari-essential-headset-wireless",
+      "name": "Razer Nari Essential",
+      "vendor": "razer",
+      "kind": "headset",
+      "usb": [
+        "1532:051e"
+      ],
+      "path": "devices/razer/razer-nari-essential-headset-wireless.ts"
+    },
+    {
+      "id": "razer/razer-nari-ultimate-headset",
+      "name": "Razer Nari Ultimate Edition",
+      "vendor": "razer",
+      "kind": "headset",
+      "usb": [
+        "1532:051a"
+      ],
+      "path": "devices/razer/razer-nari-ultimate-headset.ts"
+    },
+    {
+      "id": "razer/razer-nommo-chroma-speakers",
+      "name": "Razer Nommo Chroma",
+      "vendor": "razer",
+      "kind": "speaker",
+      "usb": [
+        "1532:0517"
+      ],
+      "path": "devices/razer/razer-nommo-chroma-speakers.ts"
+    },
+    {
+      "id": "razer/razer-nommo-pro-speakers",
+      "name": "Razer Nommo Pro",
+      "vendor": "razer",
+      "kind": "speaker",
+      "usb": [
+        "1532:0518"
+      ],
+      "path": "devices/razer/razer-nommo-pro-speakers.ts"
+    },
+    {
+      "id": "razer/razer-orbweaver-chroma-keypad-broken",
+      "name": "Razer Orbweaver Chroma",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0207"
+      ],
+      "path": "devices/razer/razer-orbweaver-chroma-keypad-broken.ts"
+    },
+    {
+      "id": "razer/razer-ornata-chroma-keyboard",
+      "name": "Razer Ornata Chroma",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:021e"
+      ],
+      "path": "devices/razer/razer-ornata-chroma-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-ornata-v2-keyboard",
+      "name": "Razer Ornata V2",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:025d"
+      ],
+      "path": "devices/razer/razer-ornata-v2-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-ornata-v3-keyboard",
+      "name": "Razer Ornata V3",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:028f",
+        "1532:02a1"
+      ],
+      "path": "devices/razer/razer-ornata-v3-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-ornata-v3-x-keyboard",
+      "name": "Razer Ornata V3 X",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0294",
+        "1532:02a2"
+      ],
+      "path": "devices/razer/razer-ornata-v3-x-keyboard.ts"
+    },
+    {
+      "id": "razer/razer-pwm-controller",
+      "name": "Razer PWM Controller",
+      "vendor": "razer",
+      "kind": "controller",
+      "usb": [
+        "1532:0f3c"
+      ],
+      "path": "devices/razer/razer-pwm-controller.ts"
+    },
+    {
+      "id": "razer/razer-raptor-27-inch-monitor",
+      "name": "Razer Raptor 27 Inch",
+      "vendor": "razer",
+      "kind": "monitor",
+      "usb": [
+        "1532:0f12"
+      ],
+      "path": "devices/razer/razer-raptor-27-inch-monitor.ts"
+    },
+    {
+      "id": "razer/razer-strider-chroma-mouse-mat",
+      "name": "Razer Strider Chroma",
+      "vendor": "razer",
+      "kind": "mousepad",
+      "usb": [
+        "1532:0c05"
+      ],
+      "path": "devices/razer/razer-strider-chroma-mouse-mat.ts"
+    },
+    {
+      "id": "razer/razer-tartarus-pro-keypad",
+      "name": "Razer Tartarus Pro",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:0244"
+      ],
+      "path": "devices/razer/razer-tartarus-pro-keypad.ts"
+    },
+    {
+      "id": "razer/razer-tartarus-v2-keypad",
+      "name": "Razer Tartarus V2",
+      "vendor": "razer",
+      "kind": "keyboard",
+      "usb": [
+        "1532:022b"
+      ],
+      "path": "devices/razer/razer-tartarus-v2-keypad.ts"
+    },
+    {
+      "id": "razer/razer-thuderbolt-dock",
+      "name": "Razer Thunderbolt Dock",
+      "vendor": "razer",
+      "kind": "other",
+      "usb": [
+        "1532:0f21"
+      ],
+      "path": "devices/razer/razer-thuderbolt-dock.ts"
+    },
+    {
+      "id": "razer/razer-tomahawk-case",
+      "name": "Razer Tomahawk ATX Case",
+      "vendor": "razer",
+      "kind": "controller",
+      "usb": [
+        "1532:0f17"
+      ],
+      "path": "devices/razer/razer-tomahawk-case.ts"
+    },
+    {
+      "id": "roccat/roccat-aimo-mousepad",
+      "name": "Roccat AIMO Pad",
+      "vendor": "roccat",
+      "kind": "mousepad",
+      "usb": [
+        "1e7d:343a"
+      ],
+      "path": "devices/roccat/roccat-aimo-mousepad.ts"
+    },
+    {
+      "id": "roccat/roccat-aimo-wide-mousepad",
+      "name": "Roccat AIMO Pad Wide",
+      "vendor": "roccat",
+      "kind": "mousepad",
+      "usb": [
+        "1e7d:343b"
+      ],
+      "path": "devices/roccat/roccat-aimo-wide-mousepad.ts"
+    },
+    {
+      "id": "roccat/roccat-burst-core-mouse",
+      "name": "Roccat Burst Core",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2de6"
+      ],
+      "path": "devices/roccat/roccat-burst-core-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-burst-pro-air-mouse-wired",
+      "name": "Roccat Burst Pro Air - Wired",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2cab"
+      ],
+      "path": "devices/roccat/roccat-burst-pro-air-mouse-wired.ts"
+    },
+    {
+      "id": "roccat/roccat-burst-pro-air-mouse-wireless",
+      "name": "Roccat Burst Pro Air",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2ca6"
+      ],
+      "path": "devices/roccat/roccat-burst-pro-air-mouse-wireless.ts"
+    },
+    {
+      "id": "roccat/roccat-burst-pro-mouse",
+      "name": "Roccat Burst Pro",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2de1"
+      ],
+      "path": "devices/roccat/roccat-burst-pro-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-elo-7-1-air-headset",
+      "name": "Roccat Elo 7.1 Air",
+      "vendor": "roccat",
+      "kind": "headset",
+      "usb": [
+        "1e7d:3a37"
+      ],
+      "path": "devices/roccat/roccat-elo-7-1-air-headset.ts"
+    },
+    {
+      "id": "roccat/roccat-elo-7-1-usb-headset",
+      "name": "Roccat Elo 7.1 USB",
+      "vendor": "roccat",
+      "kind": "headset",
+      "usb": [
+        "1e7d:3a34"
+      ],
+      "path": "devices/roccat/roccat-elo-7-1-usb-headset.ts"
+    },
+    {
+      "id": "roccat/roccat-kain-100-mouse",
+      "name": "Roccat Kain 100",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2d00"
+      ],
+      "path": "devices/roccat/roccat-kain-100-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-kain-120-mouse",
+      "name": "Roccat Kain 120",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2d5c"
+      ],
+      "path": "devices/roccat/roccat-kain-120-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-kain-200-mouse-wired",
+      "name": "Roccat Kain 200",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2d5f"
+      ],
+      "path": "devices/roccat/roccat-kain-200-mouse-wired.ts"
+    },
+    {
+      "id": "roccat/roccat-kain-200-mouse-wireless",
+      "name": "Roccat Kain 200",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2d60"
+      ],
+      "path": "devices/roccat/roccat-kain-200-mouse-wireless.ts"
+    },
+    {
+      "id": "roccat/roccat-kone-mouse",
+      "name": "Roccat Kone",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2e27"
+      ],
+      "path": "devices/roccat/roccat-kone-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-kone-pro-air-mouse",
+      "name": "Roccat Kone Pro Air",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2c8e"
+      ],
+      "path": "devices/roccat/roccat-kone-pro-air-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-kone-pro-air-mouse-wired-mode",
+      "name": "Roccat Kone Pro Air Wired Mode",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2c92"
+      ],
+      "path": "devices/roccat/roccat-kone-pro-air-mouse-wired-mode.ts"
+    },
+    {
+      "id": "roccat/roccat-kone-pro-mouse",
+      "name": "Roccat Kone Pro",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2c88"
+      ],
+      "path": "devices/roccat/roccat-kone-pro-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-kone-remastered-mouse",
+      "name": "Roccat Kone Remastered",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2e2c"
+      ],
+      "path": "devices/roccat/roccat-kone-remastered-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-kone-xp-air",
+      "name": "Roccat Kone XP Air",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2cb6"
+      ],
+      "path": "devices/roccat/roccat-kone-xp-air.ts"
+    },
+    {
+      "id": "roccat/roccat-kone-xp-air-dock",
+      "name": "Roccat Kone XP Air Dock",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2cb8"
+      ],
+      "path": "devices/roccat/roccat-kone-xp-air-dock.ts"
+    },
+    {
+      "id": "roccat/roccat-kone-xp-air-mouse-wired",
+      "name": "Roccat Kone XP Air - Wired",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2cb2"
+      ],
+      "path": "devices/roccat/roccat-kone-xp-air-mouse-wired.ts"
+    },
+    {
+      "id": "roccat/roccat-kone-xp-mouse",
+      "name": "Roccat Kone XP",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2c8b"
+      ],
+      "path": "devices/roccat/roccat-kone-xp-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-kova-aimo-mouse",
+      "name": "Roccat Kova Aimo",
+      "vendor": "roccat",
+      "kind": "mouse",
+      "usb": [
+        "1e7d:2cf1"
+      ],
+      "path": "devices/roccat/roccat-kova-aimo-mouse.ts"
+    },
+    {
+      "id": "roccat/roccat-magma-keyboard",
+      "name": "Roccat Magma",
+      "vendor": "roccat",
+      "kind": "keyboard",
+      "usb": [
+        "1e7d:3124"
+      ],
+      "path": "devices/roccat/roccat-magma-keyboard.ts"
+    },
+    {
+      "id": "roccat/roccat-pyro-keyboard",
+      "name": "Roccat Pyro",
+      "vendor": "roccat",
+      "kind": "keyboard",
+      "usb": [
+        "1e7d:314c"
+      ],
+      "path": "devices/roccat/roccat-pyro-keyboard.ts"
+    },
+    {
+      "id": "roccat/roccat-syn-pro-air-headset",
+      "name": "Roccat Syn Pro Air",
+      "vendor": "roccat",
+      "kind": "headset",
+      "usb": [
+        "1e7d:3a3b"
+      ],
+      "path": "devices/roccat/roccat-syn-pro-air-headset.ts"
+    },
+    {
+      "id": "roccat/roccat-torch-microphone",
+      "name": "Roccat Torch",
+      "vendor": "roccat",
+      "kind": "microphone",
+      "usb": [
+        "1e7d:3a56"
+      ],
+      "path": "devices/roccat/roccat-torch-microphone.ts"
+    },
+    {
+      "id": "roccat/roccat-vulcan-100-keyboard",
+      "name": "Roccat Vulcan 100",
+      "vendor": "roccat",
+      "kind": "keyboard",
+      "usb": [
+        "1e7d:307a"
+      ],
+      "path": "devices/roccat/roccat-vulcan-100-keyboard.ts"
+    },
+    {
+      "id": "roccat/roccat-vulcan-120-keyboard",
+      "name": "Roccat Vulcan 120",
+      "vendor": "roccat",
+      "kind": "keyboard",
+      "usb": [
+        "1e7d:3098"
+      ],
+      "path": "devices/roccat/roccat-vulcan-120-keyboard.ts"
+    },
+    {
+      "id": "roccat/roccat-vulcan-ii-max-keyboard",
+      "name": "Roccat Vulcan II MAX",
+      "vendor": "roccat",
+      "kind": "keyboard",
+      "usb": [
+        "1e7d:2ee2"
+      ],
+      "path": "devices/roccat/roccat-vulcan-ii-max-keyboard.ts"
+    },
+    {
+      "id": "roccat/roccat-vulcan-ii-mini-keyboard",
+      "name": "Roccat Vulcan II Mini",
+      "vendor": "roccat",
+      "kind": "keyboard",
+      "usb": [
+        "1e7d:2f09"
+      ],
+      "path": "devices/roccat/roccat-vulcan-ii-mini-keyboard.ts"
+    },
+    {
+      "id": "roccat/roccat-vulcan-pro-keyboard",
+      "name": "Roccat Vulcan Pro",
+      "vendor": "roccat",
+      "kind": "keyboard",
+      "usb": [
+        "1e7d:30f7"
+      ],
+      "path": "devices/roccat/roccat-vulcan-pro-keyboard.ts"
+    },
+    {
+      "id": "roccat/roccat-vulcan-pro-tkl-keyboard",
+      "name": "Roccat Vulcan Pro TKL",
+      "vendor": "roccat",
+      "kind": "keyboard",
+      "usb": [
+        "1e7d:311a"
+      ],
+      "path": "devices/roccat/roccat-vulcan-pro-tkl-keyboard.ts"
+    },
+    {
+      "id": "roccat/roccat-vulcan-tkl-keyboard",
+      "name": "Roccat Vulcan TKL",
+      "vendor": "roccat",
+      "kind": "keyboard",
+      "usb": [
+        "1e7d:2fee"
+      ],
+      "path": "devices/roccat/roccat-vulcan-tkl-keyboard.ts"
+    },
+    {
+      "id": "royal-kludge/rk-61-keyboard",
+      "name": "Royal Kludge RK61",
+      "vendor": "royal-kludge",
+      "kind": "keyboard",
+      "usb": [
+        "258a:0055",
+        "258a:007a",
+        "258a:0060",
+        "258a:004a"
+      ],
+      "path": "devices/royal-kludge/rk-61-keyboard.ts"
+    },
+    {
+      "id": "royal-kludge/rk-84-keyboard",
+      "name": "Royal Kludge RK84",
+      "vendor": "royal-kludge",
+      "kind": "keyboard",
+      "usb": [
+        "258a:005d",
+        "258a:0059",
+        "258a:00c8",
+        "258a:010d",
+        "258a:00f4"
+      ],
+      "path": "devices/royal-kludge/rk-84-keyboard.ts"
+    },
+    {
+      "id": "sony/sony-dual-sense-controller",
+      "name": "Sony Dualsense Controller",
+      "vendor": "sony",
+      "kind": "controller",
+      "usb": [
+        "054c:0ce6"
+      ],
+      "path": "devices/sony/sony-dual-sense-controller.ts"
+    },
+    {
+      "id": "sony/sony-dualshock-4-controller-wired",
+      "name": "Sony Dualshock 4",
+      "vendor": "sony",
+      "kind": "controller",
+      "usb": [
+        "054c:05c4",
+        "054c:09cc"
+      ],
+      "path": "devices/sony/sony-dualshock-4-controller-wired.ts"
+    },
+    {
+      "id": "speedlink/speedlink-orios-rgb-gaming-mouse",
+      "name": "Speedlink ORIOS RGB Gaming Mouse",
+      "vendor": "speedlink",
+      "kind": "mouse",
+      "usb": [
+        "0c45:5f01"
+      ],
+      "path": "devices/speedlink/speedlink-orios-rgb-gaming-mouse.ts"
+    },
+    {
+      "id": "speedlink/speedlink-orios-rgb-gaming-mousepad",
+      "name": "Speedlink ORIOS RGB Gaming Mousepad",
+      "vendor": "speedlink",
+      "kind": "mousepad",
+      "usb": [
+        "0c45:763d"
+      ],
+      "path": "devices/speedlink/speedlink-orios-rgb-gaming-mousepad.ts"
+    },
+    {
+      "id": "speedlink/speedlink-orios-rgb-opto-mech-kb",
+      "name": "Speedlink ORIOS RGB Opto-Mech KB",
+      "vendor": "speedlink",
+      "kind": "controller",
+      "usb": [
+        "0c45:763e"
+      ],
+      "path": "devices/speedlink/speedlink-orios-rgb-opto-mech-kb.ts"
+    },
+    {
+      "id": "srgbmods-net/srgbmods-lc-v1",
+      "name": "SRGBmods LED Controller v1",
+      "vendor": "srgbmods-net",
+      "kind": "keyboard",
+      "usb": [
+        "16d0:1205"
+      ],
+      "path": "devices/srgbmods-net/srgbmods-lc-v1.ts"
+    },
+    {
+      "id": "srgbmods-net/srgbmods-lc-v2",
+      "name": "SRGBmods LED Controller v2",
+      "vendor": "srgbmods-net",
+      "kind": "keyboard",
+      "usb": [
+        "16d0:1201"
+      ],
+      "path": "devices/srgbmods-net/srgbmods-lc-v2.ts"
+    },
+    {
+      "id": "srgbmods-net/srgbmods-pico-lc",
+      "name": "SRGBmods Pico LC",
+      "vendor": "srgbmods-net",
+      "kind": "controller",
+      "usb": [
+        "16d0:1123"
+      ],
+      "path": "devices/srgbmods-net/srgbmods-pico-lc.ts"
+    },
+    {
+      "id": "srgbmods-net/srgbmods-wifi-lc-nanoleaf",
+      "name": "SRGBmods Wifi LC - Nanoleaf",
+      "vendor": "srgbmods-net",
+      "kind": "controller",
+      "usb": [
+        "16d0:1176"
+      ],
+      "path": "devices/srgbmods-net/srgbmods-wifi-lc-nanoleaf.ts"
+    },
+    {
+      "id": "srgbmods-net/srgbmods-wifi-lc-wled",
+      "name": "SRGBmods Wifi LC - WLED",
+      "vendor": "srgbmods-net",
+      "kind": "controller",
+      "usb": [
+        "16d0:113b"
+      ],
+      "path": "devices/srgbmods-net/srgbmods-wifi-lc-wled.ts"
+    },
+    {
+      "id": "steelseries/arctis-nova-3",
+      "name": "SteelSeries Arctis Nova 3",
+      "vendor": "steelseries",
+      "kind": "headset",
+      "usb": [
+        "1038:12ec"
+      ],
+      "path": "devices/steelseries/arctis-nova-3.ts",
+      "steady": true,
+      "interval": 1000
+    },
+    {
+      "id": "steelseries/steelseries-aerox-3-mouse",
+      "name": "SteelSeries Aerox 3",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:1836"
+      ],
+      "path": "devices/steelseries/steelseries-aerox-3-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-3-keyboard",
+      "name": "SteelSeries Apex 3",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:161a"
+      ],
+      "path": "devices/steelseries/steelseries-apex-3-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-3-tkl-keyboard",
+      "name": "SteelSeries Apex 3 TKL",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1622"
+      ],
+      "path": "devices/steelseries/steelseries-apex-3-tkl-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-5-keyboard",
+      "name": "SteelSeries Apex 5",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:161c"
+      ],
+      "path": "devices/steelseries/steelseries-apex-5-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-7-keyboard",
+      "name": "SteelSeries Apex 7",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1612"
+      ],
+      "path": "devices/steelseries/steelseries-apex-7-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-7-tkl-keyboard",
+      "name": "SteelSeries Apex 7 TKL",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1618"
+      ],
+      "path": "devices/steelseries/steelseries-apex-7-tkl-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-9-mini-keyboard",
+      "name": "SteelSeries Apex 9 Mini",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1620"
+      ],
+      "path": "devices/steelseries/steelseries-apex-9-mini-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-9-tkl-keyboard",
+      "name": "SteelSeries Apex 9 TKL",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1634"
+      ],
+      "path": "devices/steelseries/steelseries-apex-9-tkl-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-m750-keyboard",
+      "name": "SteelSeries Apex M750 RGB",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:0616"
+      ],
+      "path": "devices/steelseries/steelseries-apex-m750-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-m750-tkl-pubg-keyboard",
+      "name": "SteelSeries Apex M750 TKL PUBG Edition",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:0619"
+      ],
+      "path": "devices/steelseries/steelseries-apex-m750-tkl-pubg-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-pro-keyboard",
+      "name": "SteelSeries Apex Pro",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1610"
+      ],
+      "path": "devices/steelseries/steelseries-apex-pro-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-pro-mini-keyboard",
+      "name": "SteelSeries Apex Pro Mini",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1626",
+        "1038:161e"
+      ],
+      "path": "devices/steelseries/steelseries-apex-pro-mini-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-pro-tkl-2023-keyboard",
+      "name": "SteelSeries Apex Pro TKL 2023",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1628"
+      ],
+      "path": "devices/steelseries/steelseries-apex-pro-tkl-2023-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-pro-tkl-2023-wireless-keyboard",
+      "name": "SteelSeries Apex Pro TKL 2023 Wireless",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1630"
+      ],
+      "path": "devices/steelseries/steelseries-apex-pro-tkl-2023-wireless-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-apex-pro-tkl-keyboard",
+      "name": "SteelSeries Apex Pro TKL",
+      "vendor": "steelseries",
+      "kind": "keyboard",
+      "usb": [
+        "1038:1614"
+      ],
+      "path": "devices/steelseries/steelseries-apex-pro-tkl-keyboard.ts"
+    },
+    {
+      "id": "steelseries/steelseries-arctis-5-headset",
+      "name": "SteelSeries Arctis 5",
+      "vendor": "steelseries",
+      "kind": "headset",
+      "usb": [
+        "1038:1250"
+      ],
+      "path": "devices/steelseries/steelseries-arctis-5-headset.ts"
+    },
+    {
+      "id": "steelseries/steelseries-arctis-5-headset-alt-pid",
+      "name": "SteelSeries Arctis 5",
+      "vendor": "steelseries",
+      "kind": "headset",
+      "usb": [
+        "1038:12aa"
+      ],
+      "path": "devices/steelseries/steelseries-arctis-5-headset-alt-pid.ts"
+    },
+    {
+      "id": "steelseries/steelseries-arctis-pro-gamedac-headset",
+      "name": "SteelSeries Arctis Pro GameDAC",
+      "vendor": "steelseries",
+      "kind": "headset",
+      "usb": [
+        "1038:1280"
+      ],
+      "path": "devices/steelseries/steelseries-arctis-pro-gamedac-headset.ts"
+    },
+    {
+      "id": "steelseries/steelseries-arctis-pro-headset",
+      "name": "SteelSeries Arctis Pro",
+      "vendor": "steelseries",
+      "kind": "headset",
+      "usb": [
+        "1038:1252"
+      ],
+      "path": "devices/steelseries/steelseries-arctis-pro-headset.ts"
+    },
+    {
+      "id": "steelseries/steelseries-arena-7-speakers",
+      "name": "SteelSeries Arena 7",
+      "vendor": "steelseries",
+      "kind": "speaker",
+      "usb": [
+        "1038:1a00"
+      ],
+      "path": "devices/steelseries/steelseries-arena-7-speakers.ts"
+    },
+    {
+      "id": "steelseries/steelseries-arena-9-speakers",
+      "name": "SteelSeries Arena 9",
+      "vendor": "steelseries",
+      "kind": "speaker",
+      "usb": [
+        "1038:1a05"
+      ],
+      "path": "devices/steelseries/steelseries-arena-9-speakers.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-3-mouse",
+      "name": "SteelSeries Rival 3",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:184c"
+      ],
+      "path": "devices/steelseries/steelseries-rival-3-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-3-mouse-alt-pid",
+      "name": "SteelSeries Rival 3",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:1824"
+      ],
+      "path": "devices/steelseries/steelseries-rival-3-mouse-alt-pid.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-3-mouse-wireless",
+      "name": "SteelSeries Rival 3 Wireless",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:1830"
+      ],
+      "path": "devices/steelseries/steelseries-rival-3-mouse-wireless.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-310-mouse",
+      "name": "SteelSeries Rival 310",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:1720"
+      ],
+      "path": "devices/steelseries/steelseries-rival-310-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-5-destiny-mouse",
+      "name": "SteelSeries Rival 5 Destiny",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:183e"
+      ],
+      "path": "devices/steelseries/steelseries-rival-5-destiny-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-5-mouse",
+      "name": "SteelSeries Rival 5",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:183c"
+      ],
+      "path": "devices/steelseries/steelseries-rival-5-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-600-mouse",
+      "name": "SteelSeries Rival 600",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:1724"
+      ],
+      "path": "devices/steelseries/steelseries-rival-600-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-650-mouse",
+      "name": "SteelSeries Rival 650",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:172b",
+        "1038:1726"
+      ],
+      "path": "devices/steelseries/steelseries-rival-650-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-700-mouse",
+      "name": "SteelSeries Rival 700",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:1700"
+      ],
+      "path": "devices/steelseries/steelseries-rival-700-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-710-mouse",
+      "name": "SteelSeries Rival 710",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:1730"
+      ],
+      "path": "devices/steelseries/steelseries-rival-710-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-rival-prime-mouse",
+      "name": "SteelSeries Rival Prime",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:182e"
+      ],
+      "path": "devices/steelseries/steelseries-rival-prime-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-sensi-310-mouse",
+      "name": "SteelSeries Sensi 310",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:1722"
+      ],
+      "path": "devices/steelseries/steelseries-sensi-310-mouse.ts"
+    },
+    {
+      "id": "steelseries/steelseries-sensi-ten-mouse",
+      "name": "SteelSeries Sensi Ten",
+      "vendor": "steelseries",
+      "kind": "mouse",
+      "usb": [
+        "1038:1832"
+      ],
+      "path": "devices/steelseries/steelseries-sensi-ten-mouse.ts"
+    },
+    {
+      "id": "thermal-take/thermaltake-argent-mouse-bungee",
+      "name": "ThermalTake Argent Mouse Bungee",
+      "vendor": "thermal-take",
+      "kind": "mouse",
+      "usb": [
+        "264a:8020"
+      ],
+      "path": "devices/thermal-take/thermaltake-argent-mouse-bungee.ts"
+    },
+    {
+      "id": "thermal-take/thermaltake-argent-mp1-mousepad",
+      "name": "ThermalTake Argent MP1 Mousepad",
+      "vendor": "thermal-take",
+      "kind": "mousepad",
+      "usb": [
+        "264a:9011"
+      ],
+      "path": "devices/thermal-take/thermaltake-argent-mp1-mousepad.ts"
+    },
+    {
+      "id": "thermal-take/thermaltake-dpsg-psu",
+      "name": "ThermalTake DPSG PSU",
+      "vendor": "thermal-take",
+      "kind": "other",
+      "usb": [
+        "264a:2329"
+      ],
+      "path": "devices/thermal-take/thermaltake-dpsg-psu.ts"
+    },
+    {
+      "id": "thermal-take/thermaltake-e1-headphone-stand",
+      "name": "ThermalTake Argent E1 Headphone Stand",
+      "vendor": "thermal-take",
+      "kind": "headset",
+      "usb": [
+        "264a:8002"
+      ],
+      "path": "devices/thermal-take/thermaltake-e1-headphone-stand.ts"
+    },
+    {
+      "id": "thermal-take/thermaltake-hs1-headphone-stand",
+      "name": "ThermalTake Argent HS1 Headphone Stand",
+      "vendor": "thermal-take",
+      "kind": "headset",
+      "usb": [
+        "264a:8022"
+      ],
+      "path": "devices/thermal-take/thermaltake-hs1-headphone-stand.ts"
+    },
+    {
+      "id": "thermal-take/thermaltake-ledbox-0x213cf",
+      "name": "ThermalTake LedBox",
+      "vendor": "thermal-take",
+      "kind": "other",
+      "usb": [
+        "264a:213c"
+      ],
+      "path": "devices/thermal-take/thermaltake-ledbox-0x213cf.ts"
+    },
+    {
+      "id": "thermal-take/thermaltake-ledbox-standard",
+      "name": "ThermalTake LedBox",
+      "vendor": "thermal-take",
+      "kind": "mousepad",
+      "usb": [
+        "264a:2260",
+        "264a:2261",
+        "264a:2262",
+        "264a:2263",
+        "264a:2264",
+        "264a:2265",
+        "264a:2266",
+        "264a:2267",
+        "264a:2268",
+        "264a:226f",
+        "264a:232b",
+        "264a:232c",
+        "264a:232d"
+      ],
+      "path": "devices/thermal-take/thermaltake-ledbox-standard.ts"
+    },
+    {
+      "id": "thermal-take/thermaltake-riing-plus",
+      "name": "TT Floe Riing Controller",
+      "vendor": "thermal-take",
+      "kind": "controller",
+      "usb": [
+        "264a:1fa4",
+        "264a:1fa5",
+        "264a:1fa6"
+      ],
+      "path": "devices/thermal-take/thermaltake-riing-plus.ts"
+    },
+    {
+      "id": "thermal-take/thermaltake-ring-controller",
+      "name": "ThermalTake Riing Controller",
+      "vendor": "thermal-take",
+      "kind": "controller",
+      "usb": [
+        "264a:2135",
+        "264a:2136",
+        "264a:2137"
+      ],
+      "path": "devices/thermal-take/thermaltake-ring-controller.ts"
+    },
+    {
+      "id": "wooting/wooting-60he-keyboard",
+      "name": "Wooting 60 HE",
+      "vendor": "wooting",
+      "kind": "keyboard",
+      "usb": [
+        "31e3:1310",
+        "31e3:1312"
+      ],
+      "path": "devices/wooting/wooting-60he-keyboard.ts"
+    },
+    {
+      "id": "wooting/wooting-one-keyboard",
+      "name": "Wooting One Keyboard",
+      "vendor": "wooting",
+      "kind": "keyboard",
+      "usb": [
+        "03eb:ff01"
+      ],
+      "path": "devices/wooting/wooting-one-keyboard.ts"
+    },
+    {
+      "id": "wooting/wooting-two-he-keyboard",
+      "name": "Wooting Two HE",
+      "vendor": "wooting",
+      "kind": "keyboard",
+      "usb": [
+        "31e3:1230"
+      ],
+      "path": "devices/wooting/wooting-two-he-keyboard.ts"
+    },
+    {
+      "id": "xpg/xpg-summoner-keyboard",
+      "name": "XPG Summoner",
+      "vendor": "xpg",
+      "kind": "keyboard",
+      "usb": [
+        "125f:9418"
+      ],
+      "path": "devices/xpg/xpg-summoner-keyboard.ts"
+    },
+    {
+      "id": "zalman/zalman-zsync",
+      "name": "Zalman ZSYNC",
+      "vendor": "zalman",
+      "kind": "other",
+      "usb": [
+        "1c57:7ed0"
+      ],
+      "path": "devices/zalman/zalman-zsync.ts"
+    }
+  ]
+}

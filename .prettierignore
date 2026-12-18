@@ -1,0 +1,9 @@
+bun.lock
+index.json
+docs/supported-devices.md
+tests/golden.json
+ARCHITECTURE.md
+docs/device-format.md
+docs/host-api.md
+docs/shared-code.md
+docs/testing.md

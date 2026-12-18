@@ -1,0 +1,36 @@
+name: Device Request
+description: Ask for support for a device, or for a change to the format.
+labels: [enhancement]
+title: '[Request] <title>'
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GitHub Issues are for development, not support!
+
+        If you have a question or need help using Ace, head to our [Discord server](https://www.flibat.com/discord) instead.
+
+  - type: textarea
+    id: device
+    attributes:
+      label: Which device or change?
+      description: The name of the device with its USB vendor and product ids, or the change to the format.
+      placeholder: Corsair K70 Core, 1b1c:1b7e
+    validations:
+      required: true
+
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Do you know how it talks?
+      description: Links to a protocol description, a capture or an existing implementation.
+
+  - type: checkboxes
+    id: agreement-check
+    attributes:
+      label: Request Agreement
+      options:
+        - label: I've searched existing issues and this hasn't been requested before
+        - label: This is not a support request
+          required: true

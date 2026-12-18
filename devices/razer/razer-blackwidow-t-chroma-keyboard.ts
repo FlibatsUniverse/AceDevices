@@ -1,0 +1,316 @@
+import { razerCrc } from '../../lib/checksum';
+import { hexToRgb } from '../../lib/color';
+
+export const manifest: Manifest = {
+	id: 'razer/razer-blackwidow-t-chroma-keyboard',
+	name: 'Razer Blackwidow T Chroma',
+	vendor: 'razer',
+	kind: 'keyboard',
+	usb: [{ vid: 0x1532, pid: 0x0209 }],
+	grid: [22, 7],
+	conflicts: [],
+	controls: [
+		{
+			property: 'shutdownColor',
+			group: 'lighting',
+			label: 'Shutdown Color',
+			min: '0',
+			max: '360',
+			type: 'color',
+			default: '#009bde',
+		},
+		{
+			property: 'LightingMode',
+			group: 'lighting',
+			label: 'Lighting Mode',
+			type: 'combobox',
+			values: ['Canvas', 'Forced'],
+			default: 'Canvas',
+		},
+		{
+			property: 'forcedColor',
+			group: 'lighting',
+			label: 'Forced Color',
+			min: '0',
+			max: '360',
+			type: 'color',
+			default: '#009bde',
+		},
+	],
+};
+
+declare let shutdownColor: any;
+declare let LightingMode: any;
+declare let forcedColor: any;
+
+const vLedNames = [
+	'Esc',
+	'F1',
+	'F2',
+	'F3',
+	'F4',
+	'F5',
+	'F6',
+	'F7',
+	'F8',
+	'F9',
+	'F10',
+	'F11',
+	'F12',
+	'Print Screen',
+	'Scroll Lock',
+	'Pause Break',
+	'`',
+	'1',
+	'2',
+	'3',
+	'4',
+	'5',
+	'6',
+	'7',
+	'8',
+	'9',
+	'0',
+	'-_',
+	'=+',
+	'Backspace',
+	'Insert',
+	'Home',
+	'Page Up',
+	'Tab',
+	'Q',
+	'W',
+	'E',
+	'R',
+	'T',
+	'Y',
+	'U',
+	'I',
+	'O',
+	'P',
+	'[',
+	']',
+	'\\',
+	'Del',
+	'End',
+	'Page Down',
+	'CapsLock',
+	'A',
+	'S',
+	'D',
+	'F',
+	'G',
+	'H',
+	'J',
+	'K',
+	'L',
+	';',
+	"'",
+	'Enter',
+	'Left Shift',
+	'Z',
+	'X',
+	'C',
+	'V',
+	'B',
+	'N',
+	'M',
+	',',
+	'.',
+	'/',
+	'Right Shift',
+	'Up Arrow',
+	'Left Ctrl',
+	'Left Win',
+	'Left Alt',
+	'Space',
+	'Right Alt',
+	'Fn',
+	'Menu',
+	'Right Ctrl',
+	'Left Arrow',
+	'Down Arrow',
+	'Right Arrow',
+];
+
+const vLedPositions = [
+	[0, 0],
+	[1, 0],
+	[2, 0],
+	[3, 0],
+	[4, 0],
+	[5, 0],
+	[6, 0],
+	[7, 0],
+	[8, 0],
+	[9, 0],
+	[10, 0],
+	[11, 0],
+	[12, 0],
+	[14, 0],
+	[15, 0],
+	[16, 0],
+	[0, 1],
+	[1, 1],
+	[2, 1],
+	[3, 1],
+	[4, 1],
+	[5, 1],
+	[6, 1],
+	[7, 1],
+	[8, 1],
+	[9, 1],
+	[10, 1],
+	[11, 1],
+	[12, 1],
+	[13, 1],
+	[14, 1],
+	[15, 1],
+	[16, 1],
+	[0, 2],
+	[1, 2],
+	[2, 2],
+	[3, 2],
+	[4, 2],
+	[5, 2],
+	[6, 2],
+	[7, 2],
+	[8, 2],
+	[9, 2],
+	[10, 2],
+	[11, 2],
+	[12, 2],
+	[13, 2],
+	[14, 2],
+	[15, 2],
+	[16, 2],
+	[0, 3],
+	[1, 3],
+	[2, 3],
+	[3, 3],
+	[4, 3],
+	[5, 3],
+	[6, 3],
+	[7, 3],
+	[8, 3],
+	[9, 3],
+	[10, 3],
+	[11, 3],
+	[13, 3],
+	[0, 4],
+	[1, 4],
+	[2, 4],
+	[3, 4],
+	[4, 4],
+	[5, 4],
+	[6, 4],
+	[7, 4],
+	[8, 4],
+	[9, 4],
+	[10, 4],
+	[13, 4],
+	[15, 4],
+	[0, 5],
+	[1, 5],
+	[2, 5],
+	[6, 5],
+	[10, 5],
+	[11, 5],
+	[12, 5],
+	[13, 5],
+	[14, 5],
+	[15, 5],
+	[16, 5],
+];
+export function ledNames() {
+	return vLedNames;
+}
+
+export function ledPositions() {
+	return vLedPositions;
+}
+
+export function init(): void {}
+
+function SendPacket(idx?: any, shutdown = false) {
+	const packet = new Array(91).fill(0);
+	packet[0] = 0x00;
+	packet[1] = 0x00;
+	packet[2] = 0xff;
+	packet[3] = 0x00;
+	packet[4] = 0x00;
+	packet[5] = 0x00;
+	packet[6] = 0x46;
+	packet[7] = 0x03;
+	packet[8] = 0x0b;
+	packet[9] = 0xff;
+	packet[10] = idx;
+	packet[12] = 0x15;
+
+	for (let iIdx = 0; iIdx < 22; iIdx++) {
+		var col;
+
+		if (shutdown) {
+			col = hexToRgb(shutdownColor);
+		} else if (LightingMode === 'Forced') {
+			col = hexToRgb(forcedColor);
+		} else {
+			if (iIdx == 20 && idx == 0) {
+				col = leds.color(9, 6);
+			} else {
+				col = leds.color(iIdx, idx);
+			}
+		}
+		const iLedIdx = iIdx * 3 + 13;
+		packet[iLedIdx] = col[0];
+		packet[iLedIdx + 1] = col[1];
+		packet[iLedIdx + 2] = col[2];
+	}
+
+	packet[89] = razerCrc(packet);
+	hid.sendReport(packet, 91);
+	hid.pause(1);
+}
+
+function Apply() {
+	const packet = new Array(91).fill(0);
+	packet[0] = 0x00;
+	packet[1] = 0x00;
+	packet[2] = 0xff;
+	packet[3] = 0x00;
+	packet[4] = 0x00;
+	packet[5] = 0x00;
+	packet[6] = 0x02;
+	packet[7] = 0x03;
+	packet[8] = 0x0a;
+	packet[9] = 0x05;
+	packet[10] = 0x01;
+
+	packet[89] = razerCrc(packet);
+
+	hid.sendReport(packet, 91);
+}
+
+export function render(): void {
+	SendPacket(0);
+	SendPacket(1);
+	SendPacket(2);
+	SendPacket(3);
+	SendPacket(4);
+	SendPacket(5);
+	Apply();
+}
+
+export function shutdown() {
+	SendPacket(0, true);
+	SendPacket(1, true);
+	SendPacket(2, true);
+	SendPacket(3, true);
+	SendPacket(4, true);
+	SendPacket(5, true);
+	Apply();
+}
+
+export function match(endpoint: HidEndpoint) {
+	return endpoint.interface === 2;
+}
