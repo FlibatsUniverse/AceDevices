@@ -531,7 +531,7 @@ export class ModernCorsairProtocol {
 
 		if (this.IsHandleOpen(Handle)) {
 			log(
-				`CorsairProtocol: Handle is already open: [${this.GetNameOfHandle(Handle)}, ${decimalToHex(Handle, 2)}]. Attemping to close...`,
+				`CorsairProtocol: Handle is already open: [${this.GetNameOfHandle(Handle)}, ${decimalToHex(Handle, 2)}]. Attempting to close...`,
 			);
 			this.CloseHandle(Handle);
 		}
@@ -578,7 +578,7 @@ export class ModernCorsairProtocol {
 
 		if (this.IsHandleOpen(Handle)) {
 			log(
-				`CorsairProtocol: Handle is already open: [${this.GetNameOfHandle(Handle)}, ${decimalToHex(Handle, 2)}]. Attemping to close...`,
+				`CorsairProtocol: Handle is already open: [${this.GetNameOfHandle(Handle)}, ${decimalToHex(Handle, 2)}]. Attempting to close...`,
 			);
 
 			this.CloseHandle(Handle);

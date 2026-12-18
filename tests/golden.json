@@ -2361,7 +2361,7 @@
    },
    "render": {
     "calls": 208,
-    "hash": "849105d1c4cdd82b"
+    "hash": "cc7e09698cd32a4d"
    },
    "shutdown": {
     "calls": 4002,
@@ -2661,7 +2661,7 @@
    },
    "render": {
     "calls": 146,
-    "hash": "b553031412f317ce"
+    "hash": "422e6cb351a1c5d3"
    },
    "shutdown": {
     "calls": 4002,
@@ -2751,7 +2751,7 @@
    },
    "render": {
     "calls": 167,
-    "hash": "ba8f6a5b4b1533b4"
+    "hash": "08e85f695874bf06"
    },
    "shutdown": {
     "calls": 4002,
@@ -2781,7 +2781,7 @@
    },
    "render": {
     "calls": 12,
-    "hash": "bc10610493627ef9"
+    "hash": "5794222f7ee9e497"
    },
    "shutdown": {
     "calls": 4002,
@@ -2807,15 +2807,15 @@
   "talkative": {
    "init": {
     "calls": 144,
-    "hash": "2fa9452e38615a87"
+    "hash": "e71f286cccad85dc"
    },
    "render": {
     "calls": 4002,
-    "hash": "07ecbc2a15d2d147"
+    "hash": "f337bf6c9f0dc731"
    },
    "shutdown": {
     "calls": 42,
-    "hash": "a5c66c303badaf54"
+    "hash": "7924a2085fb88268"
    }
   }
  },

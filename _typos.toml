@@ -3,5 +3,7 @@ extend-exclude = [
   "**/node_modules/",
   "bun.lock",
   "index.json",
+  "tests/golden.json",
+  "docs/supported-devices.md",
   "devices/**",
 ]

@@ -54,7 +54,11 @@ function recorder(prefix) {
 	return make([]);
 }
 
-const scrub = (line) => line.replace(/(file:\/\/\/|[A-Za-z]:[\\/])[^\s"')]*/g, '<path>').replace(/\\n\s+at .*/g, '');
+const scrub = (line) =>
+	line
+		.replace(/at (\S+) \(\S*?:\d+:\d+\(\):\d+\)/g, 'at $1')
+		.replace(/(file:\/\/\/|[A-Za-z]:[\\/])[^\s"')]*/g, '<path>')
+		.replace(/\\n\s+at .*/g, '');
 
 const summarize = (rawLines) => {
 	const lines = rawLines.map(scrub);
