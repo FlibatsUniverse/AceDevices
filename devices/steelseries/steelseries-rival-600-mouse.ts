@@ -104,7 +104,7 @@ export function ledPositions() {
 
 export function shutdown() {
 	for (let i = 0; i < vLedPositions.length; i++) {
-		SendColorPacket(vLedPositions[i], true);
+		SendColorPacket(i, true);
 	}
 }
 

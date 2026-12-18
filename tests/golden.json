@@ -250,8 +250,8 @@
     "hash": "a87ca490f155b5d5"
    },
    "shutdown": {
-    "calls": 1,
-    "hash": "6ea9ef7d1769bfa9"
+    "calls": 17,
+    "hash": "357b9cd6148fab9d"
    }
   },
   "talkative": {
@@ -264,8 +264,8 @@
     "hash": "bf6b85229b96faf8"
    },
    "shutdown": {
-    "calls": 1,
-    "hash": "6ea9ef7d1769bfa9"
+    "calls": 17,
+    "hash": "357b9cd6148fab9d"
    }
   }
  },
@@ -940,8 +940,8 @@
     "hash": "b7d512535c60f3ff"
    },
    "shutdown": {
-    "calls": 1,
-    "hash": "4933237e7173cedf"
+    "calls": 3,
+    "hash": "29cb2a9ab4ca2ef0"
    }
   },
   "talkative": {
@@ -954,8 +954,8 @@
     "hash": "1eb22edf619c2506"
    },
    "shutdown": {
-    "calls": 1,
-    "hash": "4933237e7173cedf"
+    "calls": 3,
+    "hash": "29cb2a9ab4ca2ef0"
    }
   }
  },
@@ -12100,8 +12100,8 @@
     "hash": "a6f1b6899dd36f5c"
    },
    "shutdown": {
-    "calls": 1,
-    "hash": "c8fa071cb982b1ca"
+    "calls": 16,
+    "hash": "0c903a311ccad0bd"
    }
   },
   "talkative": {
@@ -12114,8 +12114,8 @@
     "hash": "414367f2560813ac"
    },
    "shutdown": {
-    "calls": 1,
-    "hash": "c8fa071cb982b1ca"
+    "calls": 16,
+    "hash": "0c903a311ccad0bd"
    }
   }
  },

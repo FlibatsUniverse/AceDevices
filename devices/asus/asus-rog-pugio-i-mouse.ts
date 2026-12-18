@@ -67,10 +67,9 @@ export function render(): void {
 }
 
 export function shutdown(SystemSuspending?: boolean) {
-	if (SystemSuspending) {
-		sendColors('#000000');
-	} else {
-		sendColors(shutdownColor);
+	const color = SystemSuspending ? '#000000' : shutdownColor;
+	for (let zone = 0; zone < 3; zone++) {
+		sendColors(zone, color);
 	}
 }
 

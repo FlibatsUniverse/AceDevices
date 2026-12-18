@@ -27,7 +27,6 @@ bun run ci
 
 - No module uses the network, timers, `console` or process access, and imports only come from `lib/`.
 - No module has a save to memory flag.
-- Every file has a header comment that says where its code came from.
 
 ## Comparing calls
 

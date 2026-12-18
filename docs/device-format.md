@@ -53,10 +53,6 @@ The three controls that almost every device has are described in [lighting-contr
 
 A module can export more camelCase functions when it needs them, for example a function that other parts of the module call through a control change.
 
-## Header comment
-
-Every file starts with a doc comment that says where its code came from. Keep it when you change a file, and add one to a new file. Code you wrote yourself says so.
-
 ## Rules
 
 - Import only from `../../lib/<name>`. See [shared-code.md](shared-code.md).

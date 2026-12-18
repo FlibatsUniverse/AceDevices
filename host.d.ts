@@ -136,7 +136,6 @@ interface Manifest {
 declare let battery: any;
 declare let mouse: any;
 declare let keyboard: any;
-declare let overrideColor: any;
 declare let dpi1: any;
 declare let dpi2: any;
 declare let dpi3: any;

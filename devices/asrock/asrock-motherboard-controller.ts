@@ -537,7 +537,7 @@ export function shutdown(SystemSuspending?: boolean) {
 				SendRGB('#000000');
 			} else {
 				for (let zone = 0; zone < 8; zone++) {
-					SetZone(zone, overrideColor);
+					SetZone(zone, '#000000');
 				}
 
 				hid.pause(3000);
@@ -551,7 +551,7 @@ export function shutdown(SystemSuspending?: boolean) {
 				SendRGB(shutdownColor);
 			} else {
 				for (let zone = 0; zone < 8; zone++) {
-					SetZone(zone, overrideColor);
+					SetZone(zone, shutdownColor);
 				}
 
 				hid.pause(3000);

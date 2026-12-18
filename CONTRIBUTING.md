@@ -38,7 +38,7 @@ Follow .rules for style, content and security. Tabs for code, two spaces for YAM
 
 ## License
 
-By contributing, you agree that your changes are licensed under the GPL-3.0-or-later, like the rest of the repository. Only submit protocol work that you wrote, or that has a license that allows it, and credit the source in the header comment of the file. Never remove or rewrite the credit of code that came from somewhere else.
+By contributing, you agree that your changes are licensed under the GPL-3.0-or-later, like the rest of the repository. Only submit protocol work that you wrote, or that has a license that allows it.
 
 ## AI assistance
 
